@@ -1,0 +1,6010 @@
+{
+  "investigation_id": 3,
+  "fingerprint": "a09df7845ecab2b9bbd1a66fb303675fc6d753babbfdaa1b5f4e485099f99ed5",
+  "graph": {
+    "batch_id": 1994,
+    "batch_code": "BAT-4521e01be1c7562aa3ffaf182171e017",
+    "as_of": "2025-02-12T00:54:36Z",
+    "cutoff_reason": "first_defect_inspection",
+    "defect_inspection_id": 1994,
+    "focus_node": "production_batch:1994",
+    "elements": {
+      "nodes": [
+        {
+          "data": {
+            "id": "machine:14",
+            "type": "machine",
+            "record_id": 14,
+            "label": "Assembly station 02",
+            "source_record_ids": [
+              615
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-3ba482d8b1b65e7496484209c63a99ca",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "machine:17",
+            "type": "machine",
+            "record_id": 17,
+            "label": "Inspection station 02",
+            "source_record_ids": [
+              618
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-075dc645f05850b5b2133b7b6c8ba602",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "machine:2",
+            "type": "machine",
+            "record_id": 2,
+            "label": "Reception station 02",
+            "source_record_ids": [
+              603
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-ada3499a4c585d3d9c4350c7549406a8",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "machine:4",
+            "type": "machine",
+            "record_id": 4,
+            "label": "Heat treatment furnace 02",
+            "source_record_ids": [
+              605
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-7200b2283e65533bb5881b84066b722f",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "machine:8",
+            "type": "machine",
+            "record_id": 8,
+            "label": "Cooling station 03",
+            "source_record_ids": [
+              609
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-a2778788a6a75255a0f4af1189539d2a",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "machine:9",
+            "type": "machine",
+            "record_id": 9,
+            "label": "CNC machining center 01",
+            "source_record_ids": [
+              610
+            ],
+            "occurred_at": "2024-12-25T06:00:00Z",
+            "ended_at": null,
+            "attributes": {
+              "machine_code": "MAC-c5edae4eaabd5ecdb938897877e7ac63",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:397",
+            "type": "maintenance_event",
+            "record_id": 397,
+            "label": "MNT-10e26fb48ee3530e8a63232cffd90ac5",
+            "source_record_ids": [
+              56215
+            ],
+            "occurred_at": "2025-02-10T19:36:23Z",
+            "ended_at": "2025-02-10T20:21:23Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:399",
+            "type": "maintenance_event",
+            "record_id": 399,
+            "label": "MNT-129f943cb3e25e4589298f0c8c8597f1",
+            "source_record_ids": [
+              56217
+            ],
+            "occurred_at": "2025-02-11T00:56:08Z",
+            "ended_at": "2025-02-11T01:41:08Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:401",
+            "type": "maintenance_event",
+            "record_id": 401,
+            "label": "MNT-adca6c1de334589cb24dcfec1f3217d2",
+            "source_record_ids": [
+              56219
+            ],
+            "occurred_at": "2025-02-11T01:40:11Z",
+            "ended_at": "2025-02-11T02:25:11Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:403",
+            "type": "maintenance_event",
+            "record_id": 403,
+            "label": "MNT-4e4470f1223b50e4be05f9c45e4e8baa",
+            "source_record_ids": [
+              56221
+            ],
+            "occurred_at": "2025-02-11T10:15:25Z",
+            "ended_at": "2025-02-11T11:00:25Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:405",
+            "type": "maintenance_event",
+            "record_id": 405,
+            "label": "MNT-2cd9337e6ee45938a10981bc9c333bab",
+            "source_record_ids": [
+              56223
+            ],
+            "occurred_at": "2025-02-11T13:24:10Z",
+            "ended_at": "2025-02-11T14:09:10Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "maintenance_event:407",
+            "type": "maintenance_event",
+            "record_id": 407,
+            "label": "MNT-1738f29d10be5fc8a133b92c6f8d40d0",
+            "source_record_ids": [
+              56225
+            ],
+            "occurred_at": "2025-02-11T21:50:58Z",
+            "ended_at": "2025-02-11T22:35:58Z",
+            "attributes": {
+              "maintenance_type": "preventive_service",
+              "runs_since_previous_service": 30
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:1",
+            "type": "manufacturing_stage",
+            "record_id": 1,
+            "label": "Raw material reception",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "raw_material_reception",
+              "stage_number": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:2",
+            "type": "manufacturing_stage",
+            "record_id": 2,
+            "label": "Furnace and heat treatment",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "stage_number": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:3",
+            "type": "manufacturing_stage",
+            "record_id": 3,
+            "label": "Controlled cooling",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "controlled_cooling",
+              "stage_number": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:4",
+            "type": "manufacturing_stage",
+            "record_id": 4,
+            "label": "CNC machining",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "cnc_machining",
+              "stage_number": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:5",
+            "type": "manufacturing_stage",
+            "record_id": 5,
+            "label": "Assembly",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "assembly",
+              "stage_number": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "manufacturing_stage:6",
+            "type": "manufacturing_stage",
+            "record_id": 6,
+            "label": "Final quality inspection",
+            "source_record_ids": [],
+            "occurred_at": null,
+            "ended_at": null,
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "stage_number": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "material_lot:357",
+            "type": "material_lot",
+            "record_id": 357,
+            "label": "LOT-1c0d11eaa6a75a0094eb4874538036ac",
+            "source_record_ids": [
+              357
+            ],
+            "occurred_at": "2025-01-07T06:02:57Z",
+            "ended_at": null,
+            "attributes": {
+              "lot_code": "LOT-1c0d11eaa6a75a0094eb4874538036ac",
+              "material_code": "SYN-STEEL-1040",
+              "received_mass_kg": 397.819,
+              "sulfur_pct": 0.05,
+              "carbon_pct": 0.4076,
+              "hardness_hb": 181.15
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11941",
+            "type": "process_event",
+            "record_id": 11941,
+            "label": "RUN-3a5962ab13d557ea8fdc850ebd33b844",
+            "source_record_ids": [
+              14959
+            ],
+            "occurred_at": "2025-02-11T19:33:35Z",
+            "ended_at": "2025-02-11T19:46:35Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-3a5962ab13d557ea8fdc850ebd33b844",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11942",
+            "type": "process_event",
+            "record_id": 11942,
+            "label": "RUN-8d8b0f1a40c2518585dee9e5c1f508db",
+            "source_record_ids": [
+              14960
+            ],
+            "occurred_at": "2025-02-11T19:53:35Z",
+            "ended_at": "2025-02-11T21:03:35Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-8d8b0f1a40c2518585dee9e5c1f508db",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11943",
+            "type": "process_event",
+            "record_id": 11943,
+            "label": "RUN-34ee419a84aa5944976cb0a266f7598e",
+            "source_record_ids": [
+              14961
+            ],
+            "occurred_at": "2025-02-11T21:09:35Z",
+            "ended_at": "2025-02-11T21:47:35Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-34ee419a84aa5944976cb0a266f7598e",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11944",
+            "type": "process_event",
+            "record_id": 11944,
+            "label": "RUN-aa59640bf70b5f7a84048702edfed9a9",
+            "source_record_ids": [
+              14962
+            ],
+            "occurred_at": "2025-02-11T21:55:35Z",
+            "ended_at": "2025-02-11T22:30:35Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-aa59640bf70b5f7a84048702edfed9a9",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11946",
+            "type": "process_event",
+            "record_id": 11946,
+            "label": "RUN-1e25ecb9f8a75e67a6eaf41c71e8623c",
+            "source_record_ids": [
+              14964
+            ],
+            "occurred_at": "2025-02-11T23:03:35Z",
+            "ended_at": "2025-02-11T23:23:35Z",
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-1e25ecb9f8a75e67a6eaf41c71e8623c",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11947",
+            "type": "process_event",
+            "record_id": 11947,
+            "label": "RUN-9df0dfc0b3db5e77801936e6a6c62f4d",
+            "source_record_ids": [
+              14965
+            ],
+            "occurred_at": "2025-02-11T20:08:52Z",
+            "ended_at": "2025-02-11T20:20:52Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-9df0dfc0b3db5e77801936e6a6c62f4d",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11948",
+            "type": "process_event",
+            "record_id": 11948,
+            "label": "RUN-ecdee91e8d465be197c4270f3b86cfde",
+            "source_record_ids": [
+              14966
+            ],
+            "occurred_at": "2025-02-11T20:29:52Z",
+            "ended_at": "2025-02-11T21:26:52Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-ecdee91e8d465be197c4270f3b86cfde",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11949",
+            "type": "process_event",
+            "record_id": 11949,
+            "label": "RUN-483d933dc56654218d42f32f8840db5a",
+            "source_record_ids": [
+              14967
+            ],
+            "occurred_at": "2025-02-11T21:31:52Z",
+            "ended_at": "2025-02-11T22:03:52Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-483d933dc56654218d42f32f8840db5a",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11950",
+            "type": "process_event",
+            "record_id": 11950,
+            "label": "RUN-e30a2b3fa2f8526282d1616721a457af",
+            "source_record_ids": [
+              14968
+            ],
+            "occurred_at": "2025-02-11T22:13:52Z",
+            "ended_at": "2025-02-11T22:57:52Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-e30a2b3fa2f8526282d1616721a457af",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11951",
+            "type": "process_event",
+            "record_id": 11951,
+            "label": "RUN-b3ac0466ad0559a384d285056e5afe15",
+            "source_record_ids": [
+              14969
+            ],
+            "occurred_at": "2025-02-11T23:00:52Z",
+            "ended_at": "2025-02-11T23:19:52Z",
+            "attributes": {
+              "operation": "assembly",
+              "run_code": "RUN-b3ac0466ad0559a384d285056e5afe15",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11952",
+            "type": "process_event",
+            "record_id": 11952,
+            "label": "RUN-153a5835e18c57399830406c04c1c582",
+            "source_record_ids": [
+              14970
+            ],
+            "occurred_at": "2025-02-11T23:23:52Z",
+            "ended_at": "2025-02-11T23:42:52Z",
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-153a5835e18c57399830406c04c1c582",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11953",
+            "type": "process_event",
+            "record_id": 11953,
+            "label": "RUN-aa71f5fa608055a188c880344f7fb01d",
+            "source_record_ids": [
+              14971
+            ],
+            "occurred_at": "2025-02-11T20:33:14Z",
+            "ended_at": "2025-02-11T20:48:14Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-aa71f5fa608055a188c880344f7fb01d",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11954",
+            "type": "process_event",
+            "record_id": 11954,
+            "label": "RUN-0cd4b0b0a9185b7fa70e0bb743f0c27a",
+            "source_record_ids": [
+              14972
+            ],
+            "occurred_at": "2025-02-11T20:56:14Z",
+            "ended_at": "2025-02-11T21:53:14Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-0cd4b0b0a9185b7fa70e0bb743f0c27a",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11955",
+            "type": "process_event",
+            "record_id": 11955,
+            "label": "RUN-388ba91f0e4b5bc49adb8d44ca705b9d",
+            "source_record_ids": [
+              14973
+            ],
+            "occurred_at": "2025-02-11T21:56:14Z",
+            "ended_at": "2025-02-11T22:31:14Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-388ba91f0e4b5bc49adb8d44ca705b9d",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11956",
+            "type": "process_event",
+            "record_id": 11956,
+            "label": "RUN-02ed8438d1735e14a33fcacb1304c1aa",
+            "source_record_ids": [
+              14974
+            ],
+            "occurred_at": "2025-02-11T22:39:14Z",
+            "ended_at": "2025-02-11T23:22:14Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-02ed8438d1735e14a33fcacb1304c1aa",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11957",
+            "type": "process_event",
+            "record_id": 11957,
+            "label": "RUN-8ee7a30c3e925a31bf0fe29ffef90f78",
+            "source_record_ids": [
+              14975
+            ],
+            "occurred_at": "2025-02-11T23:30:14Z",
+            "ended_at": "2025-02-11T23:53:14Z",
+            "attributes": {
+              "operation": "assembly",
+              "run_code": "RUN-8ee7a30c3e925a31bf0fe29ffef90f78",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11958",
+            "type": "process_event",
+            "record_id": 11958,
+            "label": "RUN-3170331e92715589b5e31faf2d6bb2a1",
+            "source_record_ids": [
+              14976
+            ],
+            "occurred_at": "2025-02-12T00:02:14Z",
+            "ended_at": "2025-02-12T00:21:14Z",
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-3170331e92715589b5e31faf2d6bb2a1",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11959",
+            "type": "process_event",
+            "record_id": 11959,
+            "label": "RUN-2e361967beee5550bfc1d422d28f3393",
+            "source_record_ids": [
+              14977
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "ended_at": "2025-02-11T21:23:36Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-2e361967beee5550bfc1d422d28f3393",
+              "stage_id": 1,
+              "candidate_ranks": [
+                3
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11960",
+            "type": "process_event",
+            "record_id": 11960,
+            "label": "RUN-e76c24eb865e5e748968371f5bc44fa7",
+            "source_record_ids": [
+              14978
+            ],
+            "occurred_at": "2025-02-11T21:29:36Z",
+            "ended_at": "2025-02-11T22:37:36Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-e76c24eb865e5e748968371f5bc44fa7",
+              "stage_id": 2,
+              "candidate_ranks": [
+                1
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11961",
+            "type": "process_event",
+            "record_id": 11961,
+            "label": "RUN-6dcc48ea87935483870a9457093e7216",
+            "source_record_ids": [
+              14979
+            ],
+            "occurred_at": "2025-02-11T22:41:36Z",
+            "ended_at": "2025-02-11T23:23:36Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-6dcc48ea87935483870a9457093e7216",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11962",
+            "type": "process_event",
+            "record_id": 11962,
+            "label": "RUN-8e861fc463a9588b835983e6536d7af0",
+            "source_record_ids": [
+              14980
+            ],
+            "occurred_at": "2025-02-11T23:26:36Z",
+            "ended_at": "2025-02-12T00:05:36Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-8e861fc463a9588b835983e6536d7af0",
+              "stage_id": 4,
+              "candidate_ranks": [
+                2
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11963",
+            "type": "process_event",
+            "record_id": 11963,
+            "label": "RUN-22ad0a80c2e2503980b3ee3c9904d8fb",
+            "source_record_ids": [
+              14981
+            ],
+            "occurred_at": "2025-02-12T00:10:36Z",
+            "ended_at": "2025-02-12T00:32:36Z",
+            "attributes": {
+              "operation": "assembly",
+              "run_code": "RUN-22ad0a80c2e2503980b3ee3c9904d8fb",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11964",
+            "type": "process_event",
+            "record_id": 11964,
+            "label": "RUN-5f2d6909fc595e93946ec7f18a4396b2",
+            "source_record_ids": [
+              14982
+            ],
+            "occurred_at": "2025-02-12T00:40:36Z",
+            "ended_at": "2025-02-12T00:54:36Z",
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-5f2d6909fc595e93946ec7f18a4396b2",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11965",
+            "type": "process_event",
+            "record_id": 11965,
+            "label": "RUN-7550fb3a76405dcb86d3eb6b0a9f32c5",
+            "source_record_ids": [
+              14983
+            ],
+            "occurred_at": "2025-02-11T21:31:11Z",
+            "ended_at": "2025-02-11T21:48:11Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-7550fb3a76405dcb86d3eb6b0a9f32c5",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11966",
+            "type": "process_event",
+            "record_id": 11966,
+            "label": "RUN-383140a42f0b5e7da412a3aee08d683d",
+            "source_record_ids": [
+              14984
+            ],
+            "occurred_at": "2025-02-11T21:53:14Z",
+            "ended_at": "2025-02-11T22:47:14Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-383140a42f0b5e7da412a3aee08d683d",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11967",
+            "type": "process_event",
+            "record_id": 11967,
+            "label": "RUN-a7d31e0ddc945830976c9cd317ccf578",
+            "source_record_ids": [
+              14985
+            ],
+            "occurred_at": "2025-02-11T22:55:14Z",
+            "ended_at": "2025-02-11T23:35:14Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-a7d31e0ddc945830976c9cd317ccf578",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11968",
+            "type": "process_event",
+            "record_id": 11968,
+            "label": "RUN-b835a5b402605d7085a73679b2815b4f",
+            "source_record_ids": [
+              14986
+            ],
+            "occurred_at": "2025-02-11T23:43:14Z",
+            "ended_at": "2025-02-12T00:27:14Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-b835a5b402605d7085a73679b2815b4f",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11969",
+            "type": "process_event",
+            "record_id": 11969,
+            "label": "RUN-2eb7337589fe56e29565765637f0e8ed",
+            "source_record_ids": [
+              14987
+            ],
+            "occurred_at": "2025-02-12T00:31:14Z",
+            "ended_at": "2025-02-12T00:46:14Z",
+            "attributes": {
+              "operation": "assembly",
+              "run_code": "RUN-2eb7337589fe56e29565765637f0e8ed",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11970",
+            "type": "process_event",
+            "record_id": 11970,
+            "label": "RUN-c482a207b91658df94c51beeee70c983",
+            "source_record_ids": [
+              14988
+            ],
+            "occurred_at": "2025-02-12T00:50:14Z",
+            "ended_at": null,
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-c482a207b91658df94c51beeee70c983",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11971",
+            "type": "process_event",
+            "record_id": 11971,
+            "label": "RUN-0cf54f7d75cd5d7094bb1a5862844ba4",
+            "source_record_ids": [
+              14989
+            ],
+            "occurred_at": "2025-02-11T22:03:34Z",
+            "ended_at": "2025-02-11T22:19:34Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-0cf54f7d75cd5d7094bb1a5862844ba4",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11972",
+            "type": "process_event",
+            "record_id": 11972,
+            "label": "RUN-da21e54589db5783b508e1c087766b1e",
+            "source_record_ids": [
+              14990
+            ],
+            "occurred_at": "2025-02-11T22:23:34Z",
+            "ended_at": "2025-02-11T23:15:34Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-da21e54589db5783b508e1c087766b1e",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11973",
+            "type": "process_event",
+            "record_id": 11973,
+            "label": "RUN-46fb64e0f8d455e6bb21b892199874b9",
+            "source_record_ids": [
+              14991
+            ],
+            "occurred_at": "2025-02-11T23:21:34Z",
+            "ended_at": "2025-02-12T00:01:34Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-46fb64e0f8d455e6bb21b892199874b9",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11974",
+            "type": "process_event",
+            "record_id": 11974,
+            "label": "RUN-a6c53458d0eb52a4a3c26ccb998970aa",
+            "source_record_ids": [
+              14992
+            ],
+            "occurred_at": "2025-02-12T00:09:34Z",
+            "ended_at": "2025-02-12T00:45:34Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-a6c53458d0eb52a4a3c26ccb998970aa",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11975",
+            "type": "process_event",
+            "record_id": 11975,
+            "label": "RUN-1fb99ccffa015ba6ab0016fb2e14265c",
+            "source_record_ids": [
+              14993
+            ],
+            "occurred_at": "2025-02-12T00:53:34Z",
+            "ended_at": null,
+            "attributes": {
+              "operation": "assembly",
+              "run_code": "RUN-1fb99ccffa015ba6ab0016fb2e14265c",
+              "stage_id": 5
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11977",
+            "type": "process_event",
+            "record_id": 11977,
+            "label": "RUN-784f8ccfbd2053038f43a8cbb6932e6b",
+            "source_record_ids": [
+              14995
+            ],
+            "occurred_at": "2025-02-11T22:36:23Z",
+            "ended_at": "2025-02-11T22:51:23Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-784f8ccfbd2053038f43a8cbb6932e6b",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11978",
+            "type": "process_event",
+            "record_id": 11978,
+            "label": "RUN-36a27ac225db5068997f64bda8e3b273",
+            "source_record_ids": [
+              14996
+            ],
+            "occurred_at": "2025-02-11T23:01:23Z",
+            "ended_at": "2025-02-11T23:57:23Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-36a27ac225db5068997f64bda8e3b273",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11979",
+            "type": "process_event",
+            "record_id": 11979,
+            "label": "RUN-63357d2fd25655eda51a56e638c5c07c",
+            "source_record_ids": [
+              14997
+            ],
+            "occurred_at": "2025-02-12T00:05:23Z",
+            "ended_at": "2025-02-12T00:40:23Z",
+            "attributes": {
+              "operation": "controlled_cooling",
+              "run_code": "RUN-63357d2fd25655eda51a56e638c5c07c",
+              "stage_id": 3
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:11980",
+            "type": "process_event",
+            "record_id": 11980,
+            "label": "RUN-7d635137b3aa52849b1b4acd1ceab22e",
+            "source_record_ids": [
+              14998
+            ],
+            "occurred_at": "2025-02-12T00:47:23Z",
+            "ended_at": null,
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-7d635137b3aa52849b1b4acd1ceab22e",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:2629",
+            "type": "process_event",
+            "record_id": 2629,
+            "label": "RUN-41be68df41e05b588e325a64ceb968bd",
+            "source_record_ids": [
+              5647
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "ended_at": "2025-01-10T11:20:57Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-41be68df41e05b588e325a64ceb968bd",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:2630",
+            "type": "process_event",
+            "record_id": 2630,
+            "label": "RUN-d54448f150f35cc6a9bc8d847052721e",
+            "source_record_ids": [
+              5648
+            ],
+            "occurred_at": "2025-01-10T11:25:57Z",
+            "ended_at": "2025-01-10T12:19:57Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-d54448f150f35cc6a9bc8d847052721e",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:2634",
+            "type": "process_event",
+            "record_id": 2634,
+            "label": "RUN-e86698397e0d57b18aebce2abaf09f19",
+            "source_record_ids": [
+              5652
+            ],
+            "occurred_at": "2025-01-10T14:14:57Z",
+            "ended_at": "2025-01-10T14:33:57Z",
+            "attributes": {
+              "operation": "final_quality_inspection",
+              "run_code": "RUN-e86698397e0d57b18aebce2abaf09f19",
+              "stage_id": 6
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:6979",
+            "type": "process_event",
+            "record_id": 6979,
+            "label": "RUN-9f4f224c231e5f128f3b421c4217a01b",
+            "source_record_ids": [
+              9997
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "ended_at": "2025-01-25T13:36:06Z",
+            "attributes": {
+              "operation": "raw_material_reception",
+              "run_code": "RUN-9f4f224c231e5f128f3b421c4217a01b",
+              "stage_id": 1
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:6980",
+            "type": "process_event",
+            "record_id": 6980,
+            "label": "RUN-94dccbc9f2d85a73b480bf50596d75ff",
+            "source_record_ids": [
+              9998
+            ],
+            "occurred_at": "2025-01-25T13:44:06Z",
+            "ended_at": "2025-01-25T14:42:06Z",
+            "attributes": {
+              "operation": "furnace_heat_treatment",
+              "run_code": "RUN-94dccbc9f2d85a73b480bf50596d75ff",
+              "stage_id": 2
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "process_event:6982",
+            "type": "process_event",
+            "record_id": 6982,
+            "label": "RUN-857ad52cbb5b54eeb55993fb0effff03",
+            "source_record_ids": [
+              10000
+            ],
+            "occurred_at": "2025-01-25T15:38:06Z",
+            "ended_at": "2025-01-25T16:11:06Z",
+            "attributes": {
+              "operation": "cnc_machining",
+              "run_code": "RUN-857ad52cbb5b54eeb55993fb0effff03",
+              "stage_id": 4
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1164",
+            "type": "production_batch",
+            "record_id": 1164,
+            "label": "BAT-0a12d0f8cf235baaa3519502b6b456a1",
+            "source_record_ids": [
+              1782
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "ended_at": "2025-01-25T17:15:06Z",
+            "attributes": {
+              "batch_code": "BAT-0a12d0f8cf235baaa3519502b6b456a1",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 116.0,
+              "unit": "pcs",
+              "material_consumed_kg": 85.264
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1991",
+            "type": "production_batch",
+            "record_id": 1991,
+            "label": "BAT-d8c3d2bb065c57d499e8b8a78ad41e9a",
+            "source_record_ids": [
+              2609
+            ],
+            "occurred_at": "2025-02-11T19:33:35Z",
+            "ended_at": "2025-02-11T23:23:35Z",
+            "attributes": {
+              "batch_code": "BAT-d8c3d2bb065c57d499e8b8a78ad41e9a",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 74.0,
+              "unit": "pcs",
+              "material_consumed_kg": 53.703
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1992",
+            "type": "production_batch",
+            "record_id": 1992,
+            "label": "BAT-d3acba24f26857d0be3e5497e3f479d0",
+            "source_record_ids": [
+              2610
+            ],
+            "occurred_at": "2025-02-11T20:08:52Z",
+            "ended_at": "2025-02-11T23:42:52Z",
+            "attributes": {
+              "batch_code": "BAT-d3acba24f26857d0be3e5497e3f479d0",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 128.0,
+              "unit": "pcs",
+              "material_consumed_kg": 101.452
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1993",
+            "type": "production_batch",
+            "record_id": 1993,
+            "label": "BAT-9bf26f96162157adac178aa8487fbea0",
+            "source_record_ids": [
+              2611
+            ],
+            "occurred_at": "2025-02-11T20:33:14Z",
+            "ended_at": "2025-02-12T00:21:14Z",
+            "attributes": {
+              "batch_code": "BAT-9bf26f96162157adac178aa8487fbea0",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 89.0,
+              "unit": "pcs",
+              "material_consumed_kg": 71.136
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1994",
+            "type": "production_batch",
+            "record_id": 1994,
+            "label": "BAT-4521e01be1c7562aa3ffaf182171e017",
+            "source_record_ids": [
+              2612
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "ended_at": "2025-02-12T00:54:36Z",
+            "attributes": {
+              "batch_code": "BAT-4521e01be1c7562aa3ffaf182171e017",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 134.0,
+              "unit": "pcs",
+              "material_consumed_kg": 108.681
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1995",
+            "type": "production_batch",
+            "record_id": 1995,
+            "label": "BAT-891180138fc95a368e055df714704deb",
+            "source_record_ids": [
+              2613
+            ],
+            "occurred_at": "2025-02-11T21:31:11Z",
+            "ended_at": null,
+            "attributes": {
+              "batch_code": "BAT-891180138fc95a368e055df714704deb",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 76.0,
+              "unit": "pcs",
+              "material_consumed_kg": 58.353
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1996",
+            "type": "production_batch",
+            "record_id": 1996,
+            "label": "BAT-f617919af6a751b29ac20ad0d970f09d",
+            "source_record_ids": [
+              2614
+            ],
+            "occurred_at": "2025-02-11T22:03:34Z",
+            "ended_at": null,
+            "attributes": {
+              "batch_code": "BAT-f617919af6a751b29ac20ad0d970f09d",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 157.0,
+              "unit": "pcs",
+              "material_consumed_kg": 120.342
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:1997",
+            "type": "production_batch",
+            "record_id": 1997,
+            "label": "BAT-6d724b801a435894984ad8aebdc44d1d",
+            "source_record_ids": [
+              2615
+            ],
+            "occurred_at": "2025-02-11T22:36:23Z",
+            "ended_at": null,
+            "attributes": {
+              "batch_code": "BAT-6d724b801a435894984ad8aebdc44d1d",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 160.0,
+              "unit": "pcs",
+              "material_consumed_kg": 122.658
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "production_batch:439",
+            "type": "production_batch",
+            "record_id": 439,
+            "label": "BAT-0c61610364a659879001f03db5a2b21f",
+            "source_record_ids": [
+              1057
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "ended_at": "2025-01-10T14:33:57Z",
+            "attributes": {
+              "batch_code": "BAT-0c61610364a659879001f03db5a2b21f",
+              "product_code": "NFC-STEEL-BRACKET-01",
+              "quantity": 118.0,
+              "unit": "pcs",
+              "material_consumed_kg": 96.485
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "quality_inspection:1994",
+            "type": "quality_inspection",
+            "record_id": 1994,
+            "label": "QIN-a359b4389c055e7a85d9a4e6071069f4",
+            "source_record_ids": [
+              58300
+            ],
+            "occurred_at": "2025-02-12T00:54:36Z",
+            "ended_at": null,
+            "attributes": {
+              "outcome": "fail",
+              "inspected_units": 134,
+              "defective_units": 8,
+              "average_hardness_hv": 269.91,
+              "max_dimension_error_mm": 0.1405
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:15945",
+            "type": "sensor_anomaly",
+            "record_id": 15945,
+            "label": "temperature_c: 879.168 C",
+            "source_record_ids": [
+              25391
+            ],
+            "occurred_at": "2025-02-11T21:39:48Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "temperature_c",
+              "value": 879.168,
+              "unit": "C",
+              "rule_id": "furnace_setpoint_deviation",
+              "reference": 850.0,
+              "threshold": 12,
+              "deviation": 29.168,
+              "comparison": "absolute_deviation"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:15947",
+            "type": "sensor_anomaly",
+            "record_id": 15947,
+            "label": "temperature_c: 880.233 C",
+            "source_record_ids": [
+              25392
+            ],
+            "occurred_at": "2025-02-11T21:55:39Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "temperature_c",
+              "value": 880.233,
+              "unit": "C",
+              "rule_id": "furnace_setpoint_deviation",
+              "reference": 850.0,
+              "threshold": 12,
+              "deviation": 30.233,
+              "comparison": "absolute_deviation"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:15949",
+            "type": "sensor_anomaly",
+            "record_id": 15949,
+            "label": "temperature_c: 879.488 C",
+            "source_record_ids": [
+              25393
+            ],
+            "occurred_at": "2025-02-11T22:11:31Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "temperature_c",
+              "value": 879.488,
+              "unit": "C",
+              "rule_id": "furnace_setpoint_deviation",
+              "reference": 850.0,
+              "threshold": 12,
+              "deviation": 29.488,
+              "comparison": "absolute_deviation"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:15951",
+            "type": "sensor_anomaly",
+            "record_id": 15951,
+            "label": "temperature_c: 879.19 C",
+            "source_record_ids": [
+              25394
+            ],
+            "occurred_at": "2025-02-11T22:27:24Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "temperature_c",
+              "value": 879.19,
+              "unit": "C",
+              "rule_id": "furnace_setpoint_deviation",
+              "reference": 850.0,
+              "threshold": 12,
+              "deviation": 29.19,
+              "comparison": "absolute_deviation"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71917",
+            "type": "sensor_anomaly",
+            "record_id": 71917,
+            "label": "vibration_rms_mm_s: 3.836 mm/s",
+            "source_record_ids": [
+              44591
+            ],
+            "occurred_at": "2025-02-11T23:32:27Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "vibration_rms_mm_s",
+              "value": 3.836,
+              "unit": "mm/s",
+              "rule_id": "vibration_high",
+              "reference": null,
+              "threshold": 2.35,
+              "deviation": 1.486,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71918",
+            "type": "sensor_anomaly",
+            "record_id": 71918,
+            "label": "tool_wear_mm: 0.3739 mm",
+            "source_record_ids": [
+              44591
+            ],
+            "occurred_at": "2025-02-11T23:32:27Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "tool_wear_mm",
+              "value": 0.3739,
+              "unit": "mm",
+              "rule_id": "tool_wear_high",
+              "reference": null,
+              "threshold": 0.18,
+              "deviation": 0.1939,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71920",
+            "type": "sensor_anomaly",
+            "record_id": 71920,
+            "label": "vibration_rms_mm_s: 3.847 mm/s",
+            "source_record_ids": [
+              44592
+            ],
+            "occurred_at": "2025-02-11T23:41:32Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "vibration_rms_mm_s",
+              "value": 3.847,
+              "unit": "mm/s",
+              "rule_id": "vibration_high",
+              "reference": null,
+              "threshold": 2.35,
+              "deviation": 1.497,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71921",
+            "type": "sensor_anomaly",
+            "record_id": 71921,
+            "label": "tool_wear_mm: 0.3787 mm",
+            "source_record_ids": [
+              44592
+            ],
+            "occurred_at": "2025-02-11T23:41:32Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "tool_wear_mm",
+              "value": 0.3787,
+              "unit": "mm",
+              "rule_id": "tool_wear_high",
+              "reference": null,
+              "threshold": 0.18,
+              "deviation": 0.1987,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71923",
+            "type": "sensor_anomaly",
+            "record_id": 71923,
+            "label": "vibration_rms_mm_s: 3.679 mm/s",
+            "source_record_ids": [
+              44593
+            ],
+            "occurred_at": "2025-02-11T23:50:38Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "vibration_rms_mm_s",
+              "value": 3.679,
+              "unit": "mm/s",
+              "rule_id": "vibration_high",
+              "reference": null,
+              "threshold": 2.35,
+              "deviation": 1.329,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71924",
+            "type": "sensor_anomaly",
+            "record_id": 71924,
+            "label": "tool_wear_mm: 0.376 mm",
+            "source_record_ids": [
+              44593
+            ],
+            "occurred_at": "2025-02-11T23:50:38Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "tool_wear_mm",
+              "value": 0.376,
+              "unit": "mm",
+              "rule_id": "tool_wear_high",
+              "reference": null,
+              "threshold": 0.18,
+              "deviation": 0.196,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71926",
+            "type": "sensor_anomaly",
+            "record_id": 71926,
+            "label": "vibration_rms_mm_s: 3.608 mm/s",
+            "source_record_ids": [
+              44594
+            ],
+            "occurred_at": "2025-02-11T23:59:45Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "vibration_rms_mm_s",
+              "value": 3.608,
+              "unit": "mm/s",
+              "rule_id": "vibration_high",
+              "reference": null,
+              "threshold": 2.35,
+              "deviation": 1.258,
+              "comparison": "upper_limit"
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "sensor_anomaly:71927",
+            "type": "sensor_anomaly",
+            "record_id": 71927,
+            "label": "tool_wear_mm: 0.3915 mm",
+            "source_record_ids": [
+              44594
+            ],
+            "occurred_at": "2025-02-11T23:59:45Z",
+            "ended_at": null,
+            "attributes": {
+              "parameter": "tool_wear_mm",
+              "value": 0.3915,
+              "unit": "mm",
+              "rule_id": "tool_wear_high",
+              "reference": null,
+              "threshold": 0.18,
+              "deviation": 0.2115,
+              "comparison": "upper_limit"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11941:process_event:11942",
+            "source": "process_event:11941",
+            "target": "process_event:11942",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14959,
+              14960
+            ],
+            "occurred_at": "2025-02-11T19:53:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11942:process_event:11943",
+            "source": "process_event:11942",
+            "target": "process_event:11943",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14960,
+              14961
+            ],
+            "occurred_at": "2025-02-11T21:09:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11943:process_event:11944",
+            "source": "process_event:11943",
+            "target": "process_event:11944",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14961,
+              14962
+            ],
+            "occurred_at": "2025-02-11T21:55:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11947:process_event:11948",
+            "source": "process_event:11947",
+            "target": "process_event:11948",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14965,
+              14966
+            ],
+            "occurred_at": "2025-02-11T20:29:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11948:process_event:11949",
+            "source": "process_event:11948",
+            "target": "process_event:11949",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14966,
+              14967
+            ],
+            "occurred_at": "2025-02-11T21:31:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11949:process_event:11950",
+            "source": "process_event:11949",
+            "target": "process_event:11950",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14967,
+              14968
+            ],
+            "occurred_at": "2025-02-11T22:13:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11950:process_event:11951",
+            "source": "process_event:11950",
+            "target": "process_event:11951",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14968,
+              14969
+            ],
+            "occurred_at": "2025-02-11T23:00:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11951:process_event:11952",
+            "source": "process_event:11951",
+            "target": "process_event:11952",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14969,
+              14970
+            ],
+            "occurred_at": "2025-02-11T23:23:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11953:process_event:11954",
+            "source": "process_event:11953",
+            "target": "process_event:11954",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14971,
+              14972
+            ],
+            "occurred_at": "2025-02-11T20:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11954:process_event:11955",
+            "source": "process_event:11954",
+            "target": "process_event:11955",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14972,
+              14973
+            ],
+            "occurred_at": "2025-02-11T21:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11955:process_event:11956",
+            "source": "process_event:11955",
+            "target": "process_event:11956",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14973,
+              14974
+            ],
+            "occurred_at": "2025-02-11T22:39:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11956:process_event:11957",
+            "source": "process_event:11956",
+            "target": "process_event:11957",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14974,
+              14975
+            ],
+            "occurred_at": "2025-02-11T23:30:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11957:process_event:11958",
+            "source": "process_event:11957",
+            "target": "process_event:11958",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14975,
+              14976
+            ],
+            "occurred_at": "2025-02-12T00:02:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11959:process_event:11960",
+            "source": "process_event:11959",
+            "target": "process_event:11960",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14977,
+              14978
+            ],
+            "occurred_at": "2025-02-11T21:29:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11960:process_event:11961",
+            "source": "process_event:11960",
+            "target": "process_event:11961",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14978,
+              14979
+            ],
+            "occurred_at": "2025-02-11T22:41:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11961:process_event:11962",
+            "source": "process_event:11961",
+            "target": "process_event:11962",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14979,
+              14980
+            ],
+            "occurred_at": "2025-02-11T23:26:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11962:process_event:11963",
+            "source": "process_event:11962",
+            "target": "process_event:11963",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14980,
+              14981
+            ],
+            "occurred_at": "2025-02-12T00:10:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11963:process_event:11964",
+            "source": "process_event:11963",
+            "target": "process_event:11964",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14981,
+              14982
+            ],
+            "occurred_at": "2025-02-12T00:40:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11965:process_event:11966",
+            "source": "process_event:11965",
+            "target": "process_event:11966",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14983,
+              14984
+            ],
+            "occurred_at": "2025-02-11T21:53:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11966:process_event:11967",
+            "source": "process_event:11966",
+            "target": "process_event:11967",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14984,
+              14985
+            ],
+            "occurred_at": "2025-02-11T22:55:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11967:process_event:11968",
+            "source": "process_event:11967",
+            "target": "process_event:11968",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14985,
+              14986
+            ],
+            "occurred_at": "2025-02-11T23:43:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11968:process_event:11969",
+            "source": "process_event:11968",
+            "target": "process_event:11969",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14986,
+              14987
+            ],
+            "occurred_at": "2025-02-12T00:31:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11969:process_event:11970",
+            "source": "process_event:11969",
+            "target": "process_event:11970",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14987,
+              14988
+            ],
+            "occurred_at": "2025-02-12T00:50:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11971:process_event:11972",
+            "source": "process_event:11971",
+            "target": "process_event:11972",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14989,
+              14990
+            ],
+            "occurred_at": "2025-02-11T22:23:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11972:process_event:11973",
+            "source": "process_event:11972",
+            "target": "process_event:11973",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14990,
+              14991
+            ],
+            "occurred_at": "2025-02-11T23:21:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11973:process_event:11974",
+            "source": "process_event:11973",
+            "target": "process_event:11974",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14991,
+              14992
+            ],
+            "occurred_at": "2025-02-12T00:09:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11974:process_event:11975",
+            "source": "process_event:11974",
+            "target": "process_event:11975",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14992,
+              14993
+            ],
+            "occurred_at": "2025-02-12T00:53:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11977:process_event:11978",
+            "source": "process_event:11977",
+            "target": "process_event:11978",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14995,
+              14996
+            ],
+            "occurred_at": "2025-02-11T23:01:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11978:process_event:11979",
+            "source": "process_event:11978",
+            "target": "process_event:11979",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14996,
+              14997
+            ],
+            "occurred_at": "2025-02-12T00:05:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:11979:process_event:11980",
+            "source": "process_event:11979",
+            "target": "process_event:11980",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              14997,
+              14998
+            ],
+            "occurred_at": "2025-02-12T00:47:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:2629:process_event:2630",
+            "source": "process_event:2629",
+            "target": "process_event:2630",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              5647,
+              5648
+            ],
+            "occurred_at": "2025-01-10T11:25:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:FOLLOWED_BY:process_event:6979:process_event:6980",
+            "source": "process_event:6979",
+            "target": "process_event:6980",
+            "relationship": "FOLLOWED_BY",
+            "source_record_ids": [
+              9997,
+              9998
+            ],
+            "occurred_at": "2025-01-25T13:44:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:INSPECTED_BY:process_event:11964:quality_inspection:1994",
+            "source": "process_event:11964",
+            "target": "quality_inspection:1994",
+            "relationship": "INSPECTED_BY",
+            "source_record_ids": [
+              14982,
+              58300
+            ],
+            "occurred_at": "2025-02-12T00:54:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:INSPECTED_BY:production_batch:1994:quality_inspection:1994",
+            "source": "production_batch:1994",
+            "target": "quality_inspection:1994",
+            "relationship": "INSPECTED_BY",
+            "source_record_ids": [
+              2612,
+              58300
+            ],
+            "occurred_at": "2025-02-12T00:54:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11941:manufacturing_stage:1",
+            "source": "process_event:11941",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14959
+            ],
+            "occurred_at": "2025-02-11T19:33:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11942:manufacturing_stage:2",
+            "source": "process_event:11942",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14960
+            ],
+            "occurred_at": "2025-02-11T19:53:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11943:manufacturing_stage:3",
+            "source": "process_event:11943",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14961
+            ],
+            "occurred_at": "2025-02-11T21:09:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11944:manufacturing_stage:4",
+            "source": "process_event:11944",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14962
+            ],
+            "occurred_at": "2025-02-11T21:55:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11946:manufacturing_stage:6",
+            "source": "process_event:11946",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14964
+            ],
+            "occurred_at": "2025-02-11T23:03:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11947:manufacturing_stage:1",
+            "source": "process_event:11947",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14965
+            ],
+            "occurred_at": "2025-02-11T20:08:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11948:manufacturing_stage:2",
+            "source": "process_event:11948",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14966
+            ],
+            "occurred_at": "2025-02-11T20:29:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11949:manufacturing_stage:3",
+            "source": "process_event:11949",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14967
+            ],
+            "occurred_at": "2025-02-11T21:31:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11950:manufacturing_stage:4",
+            "source": "process_event:11950",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14968
+            ],
+            "occurred_at": "2025-02-11T22:13:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11951:manufacturing_stage:5",
+            "source": "process_event:11951",
+            "target": "manufacturing_stage:5",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14969
+            ],
+            "occurred_at": "2025-02-11T23:00:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11952:manufacturing_stage:6",
+            "source": "process_event:11952",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14970
+            ],
+            "occurred_at": "2025-02-11T23:23:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11953:manufacturing_stage:1",
+            "source": "process_event:11953",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14971
+            ],
+            "occurred_at": "2025-02-11T20:33:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11954:manufacturing_stage:2",
+            "source": "process_event:11954",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14972
+            ],
+            "occurred_at": "2025-02-11T20:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11955:manufacturing_stage:3",
+            "source": "process_event:11955",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14973
+            ],
+            "occurred_at": "2025-02-11T21:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11956:manufacturing_stage:4",
+            "source": "process_event:11956",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14974
+            ],
+            "occurred_at": "2025-02-11T22:39:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11957:manufacturing_stage:5",
+            "source": "process_event:11957",
+            "target": "manufacturing_stage:5",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14975
+            ],
+            "occurred_at": "2025-02-11T23:30:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11958:manufacturing_stage:6",
+            "source": "process_event:11958",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14976
+            ],
+            "occurred_at": "2025-02-12T00:02:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11959:manufacturing_stage:1",
+            "source": "process_event:11959",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14977
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11960:manufacturing_stage:2",
+            "source": "process_event:11960",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14978
+            ],
+            "occurred_at": "2025-02-11T21:29:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11961:manufacturing_stage:3",
+            "source": "process_event:11961",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14979
+            ],
+            "occurred_at": "2025-02-11T22:41:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11962:manufacturing_stage:4",
+            "source": "process_event:11962",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14980
+            ],
+            "occurred_at": "2025-02-11T23:26:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11963:manufacturing_stage:5",
+            "source": "process_event:11963",
+            "target": "manufacturing_stage:5",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14981
+            ],
+            "occurred_at": "2025-02-12T00:10:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11964:manufacturing_stage:6",
+            "source": "process_event:11964",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14982
+            ],
+            "occurred_at": "2025-02-12T00:40:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11965:manufacturing_stage:1",
+            "source": "process_event:11965",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14983
+            ],
+            "occurred_at": "2025-02-11T21:31:11Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11966:manufacturing_stage:2",
+            "source": "process_event:11966",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14984
+            ],
+            "occurred_at": "2025-02-11T21:53:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11967:manufacturing_stage:3",
+            "source": "process_event:11967",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14985
+            ],
+            "occurred_at": "2025-02-11T22:55:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11968:manufacturing_stage:4",
+            "source": "process_event:11968",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14986
+            ],
+            "occurred_at": "2025-02-11T23:43:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11969:manufacturing_stage:5",
+            "source": "process_event:11969",
+            "target": "manufacturing_stage:5",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14987
+            ],
+            "occurred_at": "2025-02-12T00:31:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11970:manufacturing_stage:6",
+            "source": "process_event:11970",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14988
+            ],
+            "occurred_at": "2025-02-12T00:50:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11971:manufacturing_stage:1",
+            "source": "process_event:11971",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14989
+            ],
+            "occurred_at": "2025-02-11T22:03:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11972:manufacturing_stage:2",
+            "source": "process_event:11972",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14990
+            ],
+            "occurred_at": "2025-02-11T22:23:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11973:manufacturing_stage:3",
+            "source": "process_event:11973",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14991
+            ],
+            "occurred_at": "2025-02-11T23:21:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11974:manufacturing_stage:4",
+            "source": "process_event:11974",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14992
+            ],
+            "occurred_at": "2025-02-12T00:09:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11975:manufacturing_stage:5",
+            "source": "process_event:11975",
+            "target": "manufacturing_stage:5",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14993
+            ],
+            "occurred_at": "2025-02-12T00:53:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11977:manufacturing_stage:1",
+            "source": "process_event:11977",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14995
+            ],
+            "occurred_at": "2025-02-11T22:36:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11978:manufacturing_stage:2",
+            "source": "process_event:11978",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14996
+            ],
+            "occurred_at": "2025-02-11T23:01:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11979:manufacturing_stage:3",
+            "source": "process_event:11979",
+            "target": "manufacturing_stage:3",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14997
+            ],
+            "occurred_at": "2025-02-12T00:05:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:11980:manufacturing_stage:4",
+            "source": "process_event:11980",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              14998
+            ],
+            "occurred_at": "2025-02-12T00:47:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:2629:manufacturing_stage:1",
+            "source": "process_event:2629",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              5647
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:2630:manufacturing_stage:2",
+            "source": "process_event:2630",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              5648
+            ],
+            "occurred_at": "2025-01-10T11:25:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:2634:manufacturing_stage:6",
+            "source": "process_event:2634",
+            "target": "manufacturing_stage:6",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              5652
+            ],
+            "occurred_at": "2025-01-10T14:14:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:6979:manufacturing_stage:1",
+            "source": "process_event:6979",
+            "target": "manufacturing_stage:1",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              9997
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:6980:manufacturing_stage:2",
+            "source": "process_event:6980",
+            "target": "manufacturing_stage:2",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              9998
+            ],
+            "occurred_at": "2025-01-25T13:44:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PASSED_THROUGH:process_event:6982:manufacturing_stage:4",
+            "source": "process_event:6982",
+            "target": "manufacturing_stage:4",
+            "relationship": "PASSED_THROUGH",
+            "source_record_ids": [
+              10000
+            ],
+            "occurred_at": "2025-01-25T15:38:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11941:machine:2",
+            "source": "process_event:11941",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14959
+            ],
+            "occurred_at": "2025-02-11T19:33:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11942:machine:4",
+            "source": "process_event:11942",
+            "target": "machine:4",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              605,
+              14960
+            ],
+            "occurred_at": "2025-02-11T19:53:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11943:machine:8",
+            "source": "process_event:11943",
+            "target": "machine:8",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              609,
+              14961
+            ],
+            "occurred_at": "2025-02-11T21:09:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11946:machine:17",
+            "source": "process_event:11946",
+            "target": "machine:17",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              618,
+              14964
+            ],
+            "occurred_at": "2025-02-11T23:03:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11947:machine:2",
+            "source": "process_event:11947",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14965
+            ],
+            "occurred_at": "2025-02-11T20:08:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11951:machine:14",
+            "source": "process_event:11951",
+            "target": "machine:14",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              615,
+              14969
+            ],
+            "occurred_at": "2025-02-11T23:00:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11952:machine:17",
+            "source": "process_event:11952",
+            "target": "machine:17",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              618,
+              14970
+            ],
+            "occurred_at": "2025-02-11T23:23:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11953:machine:2",
+            "source": "process_event:11953",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14971
+            ],
+            "occurred_at": "2025-02-11T20:33:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11959:machine:2",
+            "source": "process_event:11959",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14977
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11960:machine:4",
+            "source": "process_event:11960",
+            "target": "machine:4",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              605,
+              14978
+            ],
+            "occurred_at": "2025-02-11T21:29:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11961:machine:8",
+            "source": "process_event:11961",
+            "target": "machine:8",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              609,
+              14979
+            ],
+            "occurred_at": "2025-02-11T22:41:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11962:machine:9",
+            "source": "process_event:11962",
+            "target": "machine:9",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              610,
+              14980
+            ],
+            "occurred_at": "2025-02-11T23:26:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11963:machine:14",
+            "source": "process_event:11963",
+            "target": "machine:14",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              615,
+              14981
+            ],
+            "occurred_at": "2025-02-12T00:10:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11964:machine:17",
+            "source": "process_event:11964",
+            "target": "machine:17",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              618,
+              14982
+            ],
+            "occurred_at": "2025-02-12T00:40:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11965:machine:2",
+            "source": "process_event:11965",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14983
+            ],
+            "occurred_at": "2025-02-11T21:31:11Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11974:machine:9",
+            "source": "process_event:11974",
+            "target": "machine:9",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              610,
+              14992
+            ],
+            "occurred_at": "2025-02-12T00:09:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11977:machine:2",
+            "source": "process_event:11977",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              14995
+            ],
+            "occurred_at": "2025-02-11T22:36:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11978:machine:4",
+            "source": "process_event:11978",
+            "target": "machine:4",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              605,
+              14996
+            ],
+            "occurred_at": "2025-02-11T23:01:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11979:machine:8",
+            "source": "process_event:11979",
+            "target": "machine:8",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              609,
+              14997
+            ],
+            "occurred_at": "2025-02-12T00:05:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:11980:machine:9",
+            "source": "process_event:11980",
+            "target": "machine:9",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              610,
+              14998
+            ],
+            "occurred_at": "2025-02-12T00:47:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:2629:machine:2",
+            "source": "process_event:2629",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              5647
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:2630:machine:4",
+            "source": "process_event:2630",
+            "target": "machine:4",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              605,
+              5648
+            ],
+            "occurred_at": "2025-01-10T11:25:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:2634:machine:17",
+            "source": "process_event:2634",
+            "target": "machine:17",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              618,
+              5652
+            ],
+            "occurred_at": "2025-01-10T14:14:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:6979:machine:2",
+            "source": "process_event:6979",
+            "target": "machine:2",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              603,
+              9997
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:6980:machine:4",
+            "source": "process_event:6980",
+            "target": "machine:4",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              605,
+              9998
+            ],
+            "occurred_at": "2025-01-25T13:44:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:PROCESSED_BY:process_event:6982:machine:9",
+            "source": "process_event:6982",
+            "target": "machine:9",
+            "relationship": "PROCESSED_BY",
+            "source_record_ids": [
+              610,
+              10000
+            ],
+            "occurred_at": "2025-01-25T15:38:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:14:maintenance_event:407",
+            "source": "machine:14",
+            "target": "maintenance_event:407",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              615,
+              56225
+            ],
+            "occurred_at": "2025-02-11T22:35:58Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:17:maintenance_event:403",
+            "source": "machine:17",
+            "target": "maintenance_event:403",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              618,
+              56221
+            ],
+            "occurred_at": "2025-02-11T11:00:25Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:2:maintenance_event:397",
+            "source": "machine:2",
+            "target": "maintenance_event:397",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              603,
+              56215
+            ],
+            "occurred_at": "2025-02-10T20:21:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:4:maintenance_event:401",
+            "source": "machine:4",
+            "target": "maintenance_event:401",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              605,
+              56219
+            ],
+            "occurred_at": "2025-02-11T02:25:11Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:8:maintenance_event:399",
+            "source": "machine:8",
+            "target": "maintenance_event:399",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              609,
+              56217
+            ],
+            "occurred_at": "2025-02-11T01:41:08Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:machine:9:maintenance_event:405",
+            "source": "machine:9",
+            "target": "maintenance_event:405",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              610,
+              56223
+            ],
+            "occurred_at": "2025-02-11T14:09:10Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11960:sensor_anomaly:15945",
+            "source": "process_event:11960",
+            "target": "sensor_anomaly:15945",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14978,
+              25391
+            ],
+            "occurred_at": "2025-02-11T21:39:48Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11960:sensor_anomaly:15947",
+            "source": "process_event:11960",
+            "target": "sensor_anomaly:15947",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14978,
+              25392
+            ],
+            "occurred_at": "2025-02-11T21:55:39Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11960:sensor_anomaly:15949",
+            "source": "process_event:11960",
+            "target": "sensor_anomaly:15949",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14978,
+              25393
+            ],
+            "occurred_at": "2025-02-11T22:11:31Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11960:sensor_anomaly:15951",
+            "source": "process_event:11960",
+            "target": "sensor_anomaly:15951",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14978,
+              25394
+            ],
+            "occurred_at": "2025-02-11T22:27:24Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71917",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71917",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44591
+            ],
+            "occurred_at": "2025-02-11T23:32:27Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71918",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71918",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44591
+            ],
+            "occurred_at": "2025-02-11T23:32:27Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71920",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71920",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44592
+            ],
+            "occurred_at": "2025-02-11T23:41:32Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71921",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71921",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44592
+            ],
+            "occurred_at": "2025-02-11T23:41:32Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71923",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71923",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44593
+            ],
+            "occurred_at": "2025-02-11T23:50:38Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71924",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71924",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44593
+            ],
+            "occurred_at": "2025-02-11T23:50:38Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71926",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71926",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44594
+            ],
+            "occurred_at": "2025-02-11T23:59:45Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:process_event:11962:sensor_anomaly:71927",
+            "source": "process_event:11962",
+            "target": "sensor_anomaly:71927",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              14980,
+              44594
+            ],
+            "occurred_at": "2025-02-11T23:59:45Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1164:process_event:6979",
+            "source": "production_batch:1164",
+            "target": "process_event:6979",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1782,
+              9997
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1164:process_event:6980",
+            "source": "production_batch:1164",
+            "target": "process_event:6980",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1782,
+              9998
+            ],
+            "occurred_at": "2025-01-25T13:44:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1164:process_event:6982",
+            "source": "production_batch:1164",
+            "target": "process_event:6982",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1782,
+              10000
+            ],
+            "occurred_at": "2025-01-25T15:38:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1991:process_event:11941",
+            "source": "production_batch:1991",
+            "target": "process_event:11941",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2609,
+              14959
+            ],
+            "occurred_at": "2025-02-11T19:33:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1991:process_event:11942",
+            "source": "production_batch:1991",
+            "target": "process_event:11942",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2609,
+              14960
+            ],
+            "occurred_at": "2025-02-11T19:53:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1991:process_event:11943",
+            "source": "production_batch:1991",
+            "target": "process_event:11943",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2609,
+              14961
+            ],
+            "occurred_at": "2025-02-11T21:09:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1991:process_event:11944",
+            "source": "production_batch:1991",
+            "target": "process_event:11944",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2609,
+              14962
+            ],
+            "occurred_at": "2025-02-11T21:55:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1991:process_event:11946",
+            "source": "production_batch:1991",
+            "target": "process_event:11946",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2609,
+              14964
+            ],
+            "occurred_at": "2025-02-11T23:03:35Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11947",
+            "source": "production_batch:1992",
+            "target": "process_event:11947",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14965
+            ],
+            "occurred_at": "2025-02-11T20:08:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11948",
+            "source": "production_batch:1992",
+            "target": "process_event:11948",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14966
+            ],
+            "occurred_at": "2025-02-11T20:29:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11949",
+            "source": "production_batch:1992",
+            "target": "process_event:11949",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14967
+            ],
+            "occurred_at": "2025-02-11T21:31:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11950",
+            "source": "production_batch:1992",
+            "target": "process_event:11950",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14968
+            ],
+            "occurred_at": "2025-02-11T22:13:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11951",
+            "source": "production_batch:1992",
+            "target": "process_event:11951",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14969
+            ],
+            "occurred_at": "2025-02-11T23:00:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1992:process_event:11952",
+            "source": "production_batch:1992",
+            "target": "process_event:11952",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2610,
+              14970
+            ],
+            "occurred_at": "2025-02-11T23:23:52Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11953",
+            "source": "production_batch:1993",
+            "target": "process_event:11953",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14971
+            ],
+            "occurred_at": "2025-02-11T20:33:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11954",
+            "source": "production_batch:1993",
+            "target": "process_event:11954",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14972
+            ],
+            "occurred_at": "2025-02-11T20:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11955",
+            "source": "production_batch:1993",
+            "target": "process_event:11955",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14973
+            ],
+            "occurred_at": "2025-02-11T21:56:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11956",
+            "source": "production_batch:1993",
+            "target": "process_event:11956",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14974
+            ],
+            "occurred_at": "2025-02-11T22:39:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11957",
+            "source": "production_batch:1993",
+            "target": "process_event:11957",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14975
+            ],
+            "occurred_at": "2025-02-11T23:30:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1993:process_event:11958",
+            "source": "production_batch:1993",
+            "target": "process_event:11958",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2611,
+              14976
+            ],
+            "occurred_at": "2025-02-12T00:02:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11959",
+            "source": "production_batch:1994",
+            "target": "process_event:11959",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14977
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11960",
+            "source": "production_batch:1994",
+            "target": "process_event:11960",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14978
+            ],
+            "occurred_at": "2025-02-11T21:29:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11961",
+            "source": "production_batch:1994",
+            "target": "process_event:11961",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14979
+            ],
+            "occurred_at": "2025-02-11T22:41:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11962",
+            "source": "production_batch:1994",
+            "target": "process_event:11962",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14980
+            ],
+            "occurred_at": "2025-02-11T23:26:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11963",
+            "source": "production_batch:1994",
+            "target": "process_event:11963",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14981
+            ],
+            "occurred_at": "2025-02-12T00:10:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1994:process_event:11964",
+            "source": "production_batch:1994",
+            "target": "process_event:11964",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2612,
+              14982
+            ],
+            "occurred_at": "2025-02-12T00:40:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11965",
+            "source": "production_batch:1995",
+            "target": "process_event:11965",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14983
+            ],
+            "occurred_at": "2025-02-11T21:31:11Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11966",
+            "source": "production_batch:1995",
+            "target": "process_event:11966",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14984
+            ],
+            "occurred_at": "2025-02-11T21:53:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11967",
+            "source": "production_batch:1995",
+            "target": "process_event:11967",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14985
+            ],
+            "occurred_at": "2025-02-11T22:55:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11968",
+            "source": "production_batch:1995",
+            "target": "process_event:11968",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14986
+            ],
+            "occurred_at": "2025-02-11T23:43:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11969",
+            "source": "production_batch:1995",
+            "target": "process_event:11969",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14987
+            ],
+            "occurred_at": "2025-02-12T00:31:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1995:process_event:11970",
+            "source": "production_batch:1995",
+            "target": "process_event:11970",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2613,
+              14988
+            ],
+            "occurred_at": "2025-02-12T00:50:14Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1996:process_event:11971",
+            "source": "production_batch:1996",
+            "target": "process_event:11971",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2614,
+              14989
+            ],
+            "occurred_at": "2025-02-11T22:03:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1996:process_event:11972",
+            "source": "production_batch:1996",
+            "target": "process_event:11972",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2614,
+              14990
+            ],
+            "occurred_at": "2025-02-11T22:23:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1996:process_event:11973",
+            "source": "production_batch:1996",
+            "target": "process_event:11973",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2614,
+              14991
+            ],
+            "occurred_at": "2025-02-11T23:21:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1996:process_event:11974",
+            "source": "production_batch:1996",
+            "target": "process_event:11974",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2614,
+              14992
+            ],
+            "occurred_at": "2025-02-12T00:09:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1996:process_event:11975",
+            "source": "production_batch:1996",
+            "target": "process_event:11975",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2614,
+              14993
+            ],
+            "occurred_at": "2025-02-12T00:53:34Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1997:process_event:11977",
+            "source": "production_batch:1997",
+            "target": "process_event:11977",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2615,
+              14995
+            ],
+            "occurred_at": "2025-02-11T22:36:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1997:process_event:11978",
+            "source": "production_batch:1997",
+            "target": "process_event:11978",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2615,
+              14996
+            ],
+            "occurred_at": "2025-02-11T23:01:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1997:process_event:11979",
+            "source": "production_batch:1997",
+            "target": "process_event:11979",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2615,
+              14997
+            ],
+            "occurred_at": "2025-02-12T00:05:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:1997:process_event:11980",
+            "source": "production_batch:1997",
+            "target": "process_event:11980",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              2615,
+              14998
+            ],
+            "occurred_at": "2025-02-12T00:47:23Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:439:process_event:2629",
+            "source": "production_batch:439",
+            "target": "process_event:2629",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1057,
+              5647
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:439:process_event:2630",
+            "source": "production_batch:439",
+            "target": "process_event:2630",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1057,
+              5648
+            ],
+            "occurred_at": "2025-01-10T11:25:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:RECORDED_EVENT:production_batch:439:process_event:2634",
+            "source": "production_batch:439",
+            "target": "process_event:2634",
+            "relationship": "RECORDED_EVENT",
+            "source_record_ids": [
+              1057,
+              5652
+            ],
+            "occurred_at": "2025-01-10T14:14:57Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1164",
+            "source": "production_batch:1994",
+            "target": "production_batch:1164",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              357,
+              603,
+              605,
+              610,
+              1782,
+              2612,
+              9997,
+              9998,
+              10000,
+              14977,
+              14978,
+              14980
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "material_lot"
+              ],
+              "resource_node_ids": [
+                "machine:2",
+                "machine:4",
+                "machine:9",
+                "material_lot:357"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1991",
+            "source": "production_batch:1994",
+            "target": "production_batch:1991",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              603,
+              605,
+              609,
+              618,
+              2609,
+              2612,
+              14959,
+              14960,
+              14961,
+              14962,
+              14964,
+              14977,
+              14978,
+              14979,
+              14980,
+              14982
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:17",
+                "machine:2",
+                "machine:4",
+                "machine:8",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1992",
+            "source": "production_batch:1994",
+            "target": "production_batch:1992",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              603,
+              615,
+              618,
+              2610,
+              2612,
+              14965,
+              14966,
+              14967,
+              14968,
+              14969,
+              14970,
+              14977,
+              14978,
+              14979,
+              14980,
+              14981,
+              14982
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:14",
+                "machine:17",
+                "machine:2",
+                "manufacturing_stage:1",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4",
+                "manufacturing_stage:5",
+                "manufacturing_stage:6"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1993",
+            "source": "production_batch:1994",
+            "target": "production_batch:1993",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              603,
+              2611,
+              2612,
+              14971,
+              14972,
+              14973,
+              14974,
+              14975,
+              14976,
+              14977,
+              14978,
+              14979,
+              14980,
+              14981,
+              14982
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:2",
+                "manufacturing_stage:1",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4",
+                "manufacturing_stage:5",
+                "manufacturing_stage:6"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1995",
+            "source": "production_batch:1994",
+            "target": "production_batch:1995",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              603,
+              2612,
+              2613,
+              14977,
+              14978,
+              14979,
+              14980,
+              14981,
+              14982,
+              14983,
+              14984,
+              14985,
+              14986,
+              14987,
+              14988
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:2",
+                "manufacturing_stage:1",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4",
+                "manufacturing_stage:5",
+                "manufacturing_stage:6"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1996",
+            "source": "production_batch:1994",
+            "target": "production_batch:1996",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              610,
+              2612,
+              2614,
+              14977,
+              14978,
+              14979,
+              14980,
+              14981,
+              14989,
+              14990,
+              14991,
+              14992,
+              14993
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:9",
+                "manufacturing_stage:1",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4",
+                "manufacturing_stage:5"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:1997",
+            "source": "production_batch:1994",
+            "target": "production_batch:1997",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              603,
+              605,
+              609,
+              610,
+              2612,
+              2615,
+              14977,
+              14978,
+              14979,
+              14980,
+              14995,
+              14996,
+              14997,
+              14998
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "production_window"
+              ],
+              "resource_node_ids": [
+                "machine:2",
+                "machine:4",
+                "machine:8",
+                "machine:9",
+                "manufacturing_stage:2",
+                "manufacturing_stage:3",
+                "manufacturing_stage:4"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SHARED_RESOURCE:production_batch:1994:production_batch:439",
+            "source": "production_batch:1994",
+            "target": "production_batch:439",
+            "relationship": "SHARED_RESOURCE",
+            "source_record_ids": [
+              357,
+              603,
+              605,
+              618,
+              1057,
+              2612,
+              5647,
+              5648,
+              5652,
+              14977,
+              14978,
+              14982
+            ],
+            "occurred_at": null,
+            "attributes": {
+              "match_kinds": [
+                "machine",
+                "material_lot"
+              ],
+              "resource_node_ids": [
+                "machine:17",
+                "machine:2",
+                "machine:4",
+                "material_lot:357"
+              ]
+            }
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SUPPLIED_TO:material_lot:357:production_batch:1164",
+            "source": "material_lot:357",
+            "target": "production_batch:1164",
+            "relationship": "SUPPLIED_TO",
+            "source_record_ids": [
+              357,
+              1782
+            ],
+            "occurred_at": "2025-01-25T13:23:06Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SUPPLIED_TO:material_lot:357:production_batch:1994",
+            "source": "material_lot:357",
+            "target": "production_batch:1994",
+            "relationship": "SUPPLIED_TO",
+            "source_record_ids": [
+              357,
+              2612
+            ],
+            "occurred_at": "2025-02-11T21:05:36Z",
+            "attributes": {}
+          }
+        },
+        {
+          "data": {
+            "id": "edge:SUPPLIED_TO:material_lot:357:production_batch:439",
+            "source": "material_lot:357",
+            "target": "production_batch:439",
+            "relationship": "SUPPLIED_TO",
+            "source_record_ids": [
+              357,
+              1057
+            ],
+            "occurred_at": "2025-01-10T11:02:57Z",
+            "attributes": {}
+          }
+        }
+      ]
+    },
+    "node_count": 85,
+    "edge_count": 177,
+    "truncated": true,
+    "warnings": [
+      "Graph or related-batch limit reached. Explore nodes or paginate related batches for more records."
+    ],
+    "evidence": [
+      {
+        "id": 357,
+        "source_system": "synthetic-erp",
+        "record_type": "material_lots",
+        "external_id": "LOT-1c0d11eaa6a75a0094eb4874538036ac"
+      },
+      {
+        "id": 603,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-ada3499a4c585d3d9c4350c7549406a8"
+      },
+      {
+        "id": 605,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-7200b2283e65533bb5881b84066b722f"
+      },
+      {
+        "id": 609,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-a2778788a6a75255a0f4af1189539d2a"
+      },
+      {
+        "id": 610,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-c5edae4eaabd5ecdb938897877e7ac63"
+      },
+      {
+        "id": 615,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-3ba482d8b1b65e7496484209c63a99ca"
+      },
+      {
+        "id": 618,
+        "source_system": "synthetic-cmms",
+        "record_type": "machines",
+        "external_id": "MAC-075dc645f05850b5b2133b7b6c8ba602"
+      },
+      {
+        "id": 1057,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-0c61610364a659879001f03db5a2b21f"
+      },
+      {
+        "id": 1782,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-0a12d0f8cf235baaa3519502b6b456a1"
+      },
+      {
+        "id": 2609,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-d8c3d2bb065c57d499e8b8a78ad41e9a"
+      },
+      {
+        "id": 2610,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-d3acba24f26857d0be3e5497e3f479d0"
+      },
+      {
+        "id": 2611,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-9bf26f96162157adac178aa8487fbea0"
+      },
+      {
+        "id": 2612,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-4521e01be1c7562aa3ffaf182171e017"
+      },
+      {
+        "id": 2613,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-891180138fc95a368e055df714704deb"
+      },
+      {
+        "id": 2614,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-f617919af6a751b29ac20ad0d970f09d"
+      },
+      {
+        "id": 2615,
+        "source_system": "synthetic-mes",
+        "record_type": "production_batches",
+        "external_id": "BAT-6d724b801a435894984ad8aebdc44d1d"
+      },
+      {
+        "id": 5647,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-41be68df41e05b588e325a64ceb968bd"
+      },
+      {
+        "id": 5648,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-d54448f150f35cc6a9bc8d847052721e"
+      },
+      {
+        "id": 5652,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-e86698397e0d57b18aebce2abaf09f19"
+      },
+      {
+        "id": 9997,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-9f4f224c231e5f128f3b421c4217a01b"
+      },
+      {
+        "id": 9998,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-94dccbc9f2d85a73b480bf50596d75ff"
+      },
+      {
+        "id": 10000,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-857ad52cbb5b54eeb55993fb0effff03"
+      },
+      {
+        "id": 14959,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-3a5962ab13d557ea8fdc850ebd33b844"
+      },
+      {
+        "id": 14960,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-8d8b0f1a40c2518585dee9e5c1f508db"
+      },
+      {
+        "id": 14961,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-34ee419a84aa5944976cb0a266f7598e"
+      },
+      {
+        "id": 14962,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-aa59640bf70b5f7a84048702edfed9a9"
+      },
+      {
+        "id": 14964,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-1e25ecb9f8a75e67a6eaf41c71e8623c"
+      },
+      {
+        "id": 14965,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-9df0dfc0b3db5e77801936e6a6c62f4d"
+      },
+      {
+        "id": 14966,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-ecdee91e8d465be197c4270f3b86cfde"
+      },
+      {
+        "id": 14967,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-483d933dc56654218d42f32f8840db5a"
+      },
+      {
+        "id": 14968,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-e30a2b3fa2f8526282d1616721a457af"
+      },
+      {
+        "id": 14969,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-b3ac0466ad0559a384d285056e5afe15"
+      },
+      {
+        "id": 14970,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-153a5835e18c57399830406c04c1c582"
+      },
+      {
+        "id": 14971,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-aa71f5fa608055a188c880344f7fb01d"
+      },
+      {
+        "id": 14972,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-0cd4b0b0a9185b7fa70e0bb743f0c27a"
+      },
+      {
+        "id": 14973,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-388ba91f0e4b5bc49adb8d44ca705b9d"
+      },
+      {
+        "id": 14974,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-02ed8438d1735e14a33fcacb1304c1aa"
+      },
+      {
+        "id": 14975,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-8ee7a30c3e925a31bf0fe29ffef90f78"
+      },
+      {
+        "id": 14976,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-3170331e92715589b5e31faf2d6bb2a1"
+      },
+      {
+        "id": 14977,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-2e361967beee5550bfc1d422d28f3393"
+      },
+      {
+        "id": 14978,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-e76c24eb865e5e748968371f5bc44fa7"
+      },
+      {
+        "id": 14979,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-6dcc48ea87935483870a9457093e7216"
+      },
+      {
+        "id": 14980,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-8e861fc463a9588b835983e6536d7af0"
+      },
+      {
+        "id": 14981,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-22ad0a80c2e2503980b3ee3c9904d8fb"
+      },
+      {
+        "id": 14982,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-5f2d6909fc595e93946ec7f18a4396b2"
+      },
+      {
+        "id": 14983,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-7550fb3a76405dcb86d3eb6b0a9f32c5"
+      },
+      {
+        "id": 14984,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-383140a42f0b5e7da412a3aee08d683d"
+      },
+      {
+        "id": 14985,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-a7d31e0ddc945830976c9cd317ccf578"
+      },
+      {
+        "id": 14986,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-b835a5b402605d7085a73679b2815b4f"
+      },
+      {
+        "id": 14987,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-2eb7337589fe56e29565765637f0e8ed"
+      },
+      {
+        "id": 14988,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-c482a207b91658df94c51beeee70c983"
+      },
+      {
+        "id": 14989,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-0cf54f7d75cd5d7094bb1a5862844ba4"
+      },
+      {
+        "id": 14990,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-da21e54589db5783b508e1c087766b1e"
+      },
+      {
+        "id": 14991,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-46fb64e0f8d455e6bb21b892199874b9"
+      },
+      {
+        "id": 14992,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-a6c53458d0eb52a4a3c26ccb998970aa"
+      },
+      {
+        "id": 14993,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-1fb99ccffa015ba6ab0016fb2e14265c"
+      },
+      {
+        "id": 14995,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-784f8ccfbd2053038f43a8cbb6932e6b"
+      },
+      {
+        "id": 14996,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-36a27ac225db5068997f64bda8e3b273"
+      },
+      {
+        "id": 14997,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-63357d2fd25655eda51a56e638c5c07c"
+      },
+      {
+        "id": 14998,
+        "source_system": "synthetic-mes",
+        "record_type": "production_runs",
+        "external_id": "RUN-7d635137b3aa52849b1b4acd1ceab22e"
+      },
+      {
+        "id": 25391,
+        "source_system": "synthetic-scada",
+        "record_type": "furnace_temperature_logs",
+        "external_id": "FUR-3552881b2190592eaf78748ba50bb97f"
+      },
+      {
+        "id": 25392,
+        "source_system": "synthetic-scada",
+        "record_type": "furnace_temperature_logs",
+        "external_id": "FUR-a96e5591cc245d619fb312e9a3f9f277"
+      },
+      {
+        "id": 25393,
+        "source_system": "synthetic-scada",
+        "record_type": "furnace_temperature_logs",
+        "external_id": "FUR-3d9bc17ff6b554df8e45e1933e36b58d"
+      },
+      {
+        "id": 25394,
+        "source_system": "synthetic-scada",
+        "record_type": "furnace_temperature_logs",
+        "external_id": "FUR-860a766ffe915b8b8ef25004768735a6"
+      },
+      {
+        "id": 44591,
+        "source_system": "synthetic-scada",
+        "record_type": "machine_vibration_wear",
+        "external_id": "CNC-4d405ab2e52c5e66b447b844e5d70416"
+      },
+      {
+        "id": 44592,
+        "source_system": "synthetic-scada",
+        "record_type": "machine_vibration_wear",
+        "external_id": "CNC-9b732ea8c1055696bf6a76da91f8ef26"
+      },
+      {
+        "id": 44593,
+        "source_system": "synthetic-scada",
+        "record_type": "machine_vibration_wear",
+        "external_id": "CNC-5517a5ed05385930b57b5f66216b9be3"
+      },
+      {
+        "id": 44594,
+        "source_system": "synthetic-scada",
+        "record_type": "machine_vibration_wear",
+        "external_id": "CNC-c60388cbf9a25ad99fc0a8581cc23d25"
+      },
+      {
+        "id": 56215,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-10e26fb48ee3530e8a63232cffd90ac5"
+      },
+      {
+        "id": 56217,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-129f943cb3e25e4589298f0c8c8597f1"
+      },
+      {
+        "id": 56219,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-adca6c1de334589cb24dcfec1f3217d2"
+      },
+      {
+        "id": 56221,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-4e4470f1223b50e4be05f9c45e4e8baa"
+      },
+      {
+        "id": 56223,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-2cd9337e6ee45938a10981bc9c333bab"
+      },
+      {
+        "id": 56225,
+        "source_system": "synthetic-cmms",
+        "record_type": "maintenance_history",
+        "external_id": "MNT-1738f29d10be5fc8a133b92c6f8d40d0"
+      },
+      {
+        "id": 58300,
+        "source_system": "synthetic-qms",
+        "record_type": "inspection_results",
+        "external_id": "QIN-a359b4389c055e7a85d9a4e6071069f4"
+      }
+    ],
+    "direction": "both",
+    "ordered_process_events": [
+      "process_event:11959",
+      "process_event:11960",
+      "process_event:11961",
+      "process_event:11962",
+      "process_event:11963",
+      "process_event:11964"
+    ],
+    "upstream_batch_ids": [
+      1994
+    ],
+    "related_batches": [
+      {
+        "batch_id": 1164,
+        "batch_code": "BAT-0a12d0f8cf235baaa3519502b6b456a1",
+        "released_at": "2025-01-25T13:23:06Z",
+        "completed_at": "2025-01-25T17:15:06Z",
+        "inspection_outcome": "fail",
+        "matches": [
+          {
+            "kind": "material_lot",
+            "resource_node_id": "material_lot:357",
+            "focus_event_id": null,
+            "related_event_id": null,
+            "gap_minutes": null,
+            "path": [],
+            "context_node_ids": [
+              "material_lot:357",
+              "production_batch:1164",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              357,
+              1782,
+              2612
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:6979",
+            "gap_minutes": 24929.5,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11959",
+              "process_event:6979",
+              "production_batch:1164",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              603,
+              1782,
+              2612,
+              9997,
+              14977
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:4",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:6980",
+            "gap_minutes": 24887.5,
+            "path": [],
+            "context_node_ids": [
+              "machine:4",
+              "process_event:11960",
+              "process_event:6980",
+              "production_batch:1164",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              605,
+              1782,
+              2612,
+              9998,
+              14978
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:9",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:6982",
+            "gap_minutes": 24915.5,
+            "path": [],
+            "context_node_ids": [
+              "machine:9",
+              "process_event:11962",
+              "process_event:6982",
+              "production_batch:1164",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              610,
+              1782,
+              2612,
+              10000,
+              14980
+            ]
+          }
+        ],
+        "source_record_ids": [
+          357,
+          603,
+          605,
+          610,
+          1782,
+          2612,
+          9997,
+          9998,
+          10000,
+          14977,
+          14978,
+          14980
+        ]
+      },
+      {
+        "batch_id": 439,
+        "batch_code": "BAT-0c61610364a659879001f03db5a2b21f",
+        "released_at": "2025-01-10T11:02:57Z",
+        "completed_at": "2025-01-10T14:33:57Z",
+        "inspection_outcome": "fail",
+        "matches": [
+          {
+            "kind": "material_lot",
+            "resource_node_id": "material_lot:357",
+            "focus_event_id": null,
+            "related_event_id": null,
+            "gap_minutes": null,
+            "path": [],
+            "context_node_ids": [
+              "material_lot:357",
+              "production_batch:1994",
+              "production_batch:439"
+            ],
+            "source_record_ids": [
+              357,
+              1057,
+              2612
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:17",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:2634",
+            "gap_minutes": 46686.65,
+            "path": [],
+            "context_node_ids": [
+              "machine:17",
+              "process_event:11964",
+              "process_event:2634",
+              "production_batch:1994",
+              "production_batch:439"
+            ],
+            "source_record_ids": [
+              618,
+              1057,
+              2612,
+              5652,
+              14982
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:2629",
+            "gap_minutes": 46664.65,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11959",
+              "process_event:2629",
+              "production_batch:1994",
+              "production_batch:439"
+            ],
+            "source_record_ids": [
+              603,
+              1057,
+              2612,
+              5647,
+              14977
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:4",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:2630",
+            "gap_minutes": 46629.65,
+            "path": [],
+            "context_node_ids": [
+              "machine:4",
+              "process_event:11960",
+              "process_event:2630",
+              "production_batch:1994",
+              "production_batch:439"
+            ],
+            "source_record_ids": [
+              605,
+              1057,
+              2612,
+              5648,
+              14978
+            ]
+          }
+        ],
+        "source_record_ids": [
+          357,
+          603,
+          605,
+          618,
+          1057,
+          2612,
+          5647,
+          5648,
+          5652,
+          14977,
+          14978,
+          14982
+        ]
+      },
+      {
+        "batch_id": 1993,
+        "batch_code": "BAT-9bf26f96162157adac178aa8487fbea0",
+        "released_at": "2025-02-11T20:33:14Z",
+        "completed_at": "2025-02-12T00:21:14Z",
+        "inspection_outcome": "fail",
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11953",
+            "gap_minutes": 17.367,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11953",
+              "process_event:11959",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              603,
+              2611,
+              2612,
+              14971,
+              14977
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:1",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11953",
+            "gap_minutes": 17.367,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:1",
+              "process_event:11953",
+              "process_event:11959",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14971,
+              14977
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11954",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11954",
+              "process_event:11960",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14972,
+              14978
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11955",
+            "gap_minutes": 10.367,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11955",
+              "process_event:11961",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14973,
+              14979
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11956",
+            "gap_minutes": 4.367,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11956",
+              "process_event:11962",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14974,
+              14980
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:5",
+            "focus_event_id": "process_event:11963",
+            "related_event_id": "process_event:11957",
+            "gap_minutes": 17.367,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:5",
+              "process_event:11957",
+              "process_event:11963",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14975,
+              14981
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:6",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:11958",
+            "gap_minutes": 19.367,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:6",
+              "process_event:11958",
+              "process_event:11964",
+              "production_batch:1993",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2611,
+              2612,
+              14976,
+              14982
+            ]
+          }
+        ],
+        "source_record_ids": [
+          603,
+          2611,
+          2612,
+          14971,
+          14972,
+          14973,
+          14974,
+          14975,
+          14976,
+          14977,
+          14978,
+          14979,
+          14980,
+          14981,
+          14982
+        ]
+      },
+      {
+        "batch_id": 1995,
+        "batch_code": "BAT-891180138fc95a368e055df714704deb",
+        "released_at": "2025-02-11T21:31:11Z",
+        "completed_at": null,
+        "inspection_outcome": null,
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11965",
+            "gap_minutes": 7.583,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11959",
+              "process_event:11965",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              603,
+              2612,
+              2613,
+              14977,
+              14983
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:1",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11965",
+            "gap_minutes": 7.583,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:1",
+              "process_event:11959",
+              "process_event:11965",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14977,
+              14983
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11966",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11960",
+              "process_event:11966",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14978,
+              14984
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11967",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11961",
+              "process_event:11967",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14979,
+              14985
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11968",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11962",
+              "process_event:11968",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14980,
+              14986
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:5",
+            "focus_event_id": "process_event:11963",
+            "related_event_id": "process_event:11969",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:5",
+              "process_event:11963",
+              "process_event:11969",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14981,
+              14987
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:6",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:11970",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:6",
+              "process_event:11964",
+              "process_event:11970",
+              "production_batch:1994",
+              "production_batch:1995"
+            ],
+            "source_record_ids": [
+              2612,
+              2613,
+              14982,
+              14988
+            ]
+          }
+        ],
+        "source_record_ids": [
+          603,
+          2612,
+          2613,
+          14977,
+          14978,
+          14979,
+          14980,
+          14981,
+          14982,
+          14983,
+          14984,
+          14985,
+          14986,
+          14987,
+          14988
+        ]
+      },
+      {
+        "batch_id": 1996,
+        "batch_code": "BAT-f617919af6a751b29ac20ad0d970f09d",
+        "released_at": "2025-02-11T22:03:34Z",
+        "completed_at": null,
+        "inspection_outcome": null,
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:9",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11974",
+            "gap_minutes": 3.967,
+            "path": [],
+            "context_node_ids": [
+              "machine:9",
+              "process_event:11962",
+              "process_event:11974",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              610,
+              2612,
+              2614,
+              14980,
+              14992
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:1",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11971",
+            "gap_minutes": 39.967,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:1",
+              "process_event:11959",
+              "process_event:11971",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              2612,
+              2614,
+              14977,
+              14989
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11972",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11960",
+              "process_event:11972",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              2612,
+              2614,
+              14978,
+              14990
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11973",
+            "gap_minutes": 0.0,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11961",
+              "process_event:11973",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              2612,
+              2614,
+              14979,
+              14991
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11974",
+            "gap_minutes": 3.967,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11962",
+              "process_event:11974",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              2612,
+              2614,
+              14980,
+              14992
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:5",
+            "focus_event_id": "process_event:11963",
+            "related_event_id": "process_event:11975",
+            "gap_minutes": 20.967,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:5",
+              "process_event:11963",
+              "process_event:11975",
+              "production_batch:1994",
+              "production_batch:1996"
+            ],
+            "source_record_ids": [
+              2612,
+              2614,
+              14981,
+              14993
+            ]
+          }
+        ],
+        "source_record_ids": [
+          610,
+          2612,
+          2614,
+          14977,
+          14978,
+          14979,
+          14980,
+          14981,
+          14989,
+          14990,
+          14991,
+          14992,
+          14993
+        ]
+      },
+      {
+        "batch_id": 1992,
+        "batch_code": "BAT-d3acba24f26857d0be3e5497e3f479d0",
+        "released_at": "2025-02-11T20:08:52Z",
+        "completed_at": "2025-02-11T23:42:52Z",
+        "inspection_outcome": "fail",
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:14",
+            "focus_event_id": "process_event:11963",
+            "related_event_id": "process_event:11951",
+            "gap_minutes": 50.733,
+            "path": [],
+            "context_node_ids": [
+              "machine:14",
+              "process_event:11951",
+              "process_event:11963",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              615,
+              2610,
+              2612,
+              14969,
+              14981
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:17",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:11952",
+            "gap_minutes": 57.733,
+            "path": [],
+            "context_node_ids": [
+              "machine:17",
+              "process_event:11952",
+              "process_event:11964",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              618,
+              2610,
+              2612,
+              14970,
+              14982
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11947",
+            "gap_minutes": 44.733,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11947",
+              "process_event:11959",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              603,
+              2610,
+              2612,
+              14965,
+              14977
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:1",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11947",
+            "gap_minutes": 44.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:1",
+              "process_event:11947",
+              "process_event:11959",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14965,
+              14977
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11948",
+            "gap_minutes": 2.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11948",
+              "process_event:11960",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14966,
+              14978
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11949",
+            "gap_minutes": 37.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11949",
+              "process_event:11961",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14967,
+              14979
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11950",
+            "gap_minutes": 28.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11950",
+              "process_event:11962",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14968,
+              14980
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:5",
+            "focus_event_id": "process_event:11963",
+            "related_event_id": "process_event:11951",
+            "gap_minutes": 50.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:5",
+              "process_event:11951",
+              "process_event:11963",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14969,
+              14981
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:6",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:11952",
+            "gap_minutes": 57.733,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:6",
+              "process_event:11952",
+              "process_event:11964",
+              "production_batch:1992",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2610,
+              2612,
+              14970,
+              14982
+            ]
+          }
+        ],
+        "source_record_ids": [
+          603,
+          615,
+          618,
+          2610,
+          2612,
+          14965,
+          14966,
+          14967,
+          14968,
+          14969,
+          14970,
+          14977,
+          14978,
+          14979,
+          14980,
+          14981,
+          14982
+        ]
+      },
+      {
+        "batch_id": 1997,
+        "batch_code": "BAT-6d724b801a435894984ad8aebdc44d1d",
+        "released_at": "2025-02-11T22:36:23Z",
+        "completed_at": null,
+        "inspection_outcome": null,
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11977",
+            "gap_minutes": 72.783,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11959",
+              "process_event:11977",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              603,
+              2612,
+              2615,
+              14977,
+              14995
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:4",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11978",
+            "gap_minutes": 23.783,
+            "path": [],
+            "context_node_ids": [
+              "machine:4",
+              "process_event:11960",
+              "process_event:11978",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              605,
+              2612,
+              2615,
+              14978,
+              14996
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:8",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11979",
+            "gap_minutes": 41.783,
+            "path": [],
+            "context_node_ids": [
+              "machine:8",
+              "process_event:11961",
+              "process_event:11979",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              609,
+              2612,
+              2615,
+              14979,
+              14997
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:9",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11980",
+            "gap_minutes": 41.783,
+            "path": [],
+            "context_node_ids": [
+              "machine:9",
+              "process_event:11962",
+              "process_event:11980",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              610,
+              2612,
+              2615,
+              14980,
+              14998
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11978",
+            "gap_minutes": 23.783,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11960",
+              "process_event:11978",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              2612,
+              2615,
+              14978,
+              14996
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11979",
+            "gap_minutes": 41.783,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11961",
+              "process_event:11979",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              2612,
+              2615,
+              14979,
+              14997
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11980",
+            "gap_minutes": 41.783,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11962",
+              "process_event:11980",
+              "production_batch:1994",
+              "production_batch:1997"
+            ],
+            "source_record_ids": [
+              2612,
+              2615,
+              14980,
+              14998
+            ]
+          }
+        ],
+        "source_record_ids": [
+          603,
+          605,
+          609,
+          610,
+          2612,
+          2615,
+          14977,
+          14978,
+          14979,
+          14980,
+          14995,
+          14996,
+          14997,
+          14998
+        ]
+      },
+      {
+        "batch_id": 1991,
+        "batch_code": "BAT-d8c3d2bb065c57d499e8b8a78ad41e9a",
+        "released_at": "2025-02-11T19:33:35Z",
+        "completed_at": "2025-02-11T23:23:35Z",
+        "inspection_outcome": "pass",
+        "matches": [
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:17",
+            "focus_event_id": "process_event:11964",
+            "related_event_id": "process_event:11946",
+            "gap_minutes": 77.017,
+            "path": [],
+            "context_node_ids": [
+              "machine:17",
+              "process_event:11946",
+              "process_event:11964",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              618,
+              2609,
+              2612,
+              14964,
+              14982
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:2",
+            "focus_event_id": "process_event:11959",
+            "related_event_id": "process_event:11941",
+            "gap_minutes": 79.017,
+            "path": [],
+            "context_node_ids": [
+              "machine:2",
+              "process_event:11941",
+              "process_event:11959",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              603,
+              2609,
+              2612,
+              14959,
+              14977
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:4",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11942",
+            "gap_minutes": 26.017,
+            "path": [],
+            "context_node_ids": [
+              "machine:4",
+              "process_event:11942",
+              "process_event:11960",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              605,
+              2609,
+              2612,
+              14960,
+              14978
+            ]
+          },
+          {
+            "kind": "machine",
+            "resource_node_id": "machine:8",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11943",
+            "gap_minutes": 54.017,
+            "path": [],
+            "context_node_ids": [
+              "machine:8",
+              "process_event:11943",
+              "process_event:11961",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              609,
+              2609,
+              2612,
+              14961,
+              14979
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:2",
+            "focus_event_id": "process_event:11960",
+            "related_event_id": "process_event:11942",
+            "gap_minutes": 26.017,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:2",
+              "process_event:11942",
+              "process_event:11960",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2609,
+              2612,
+              14960,
+              14978
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:3",
+            "focus_event_id": "process_event:11961",
+            "related_event_id": "process_event:11943",
+            "gap_minutes": 54.017,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:3",
+              "process_event:11943",
+              "process_event:11961",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2609,
+              2612,
+              14961,
+              14979
+            ]
+          },
+          {
+            "kind": "production_window",
+            "resource_node_id": "manufacturing_stage:4",
+            "focus_event_id": "process_event:11962",
+            "related_event_id": "process_event:11944",
+            "gap_minutes": 56.017,
+            "path": [],
+            "context_node_ids": [
+              "manufacturing_stage:4",
+              "process_event:11944",
+              "process_event:11962",
+              "production_batch:1991",
+              "production_batch:1994"
+            ],
+            "source_record_ids": [
+              2609,
+              2612,
+              14962,
+              14980
+            ]
+          }
+        ],
+        "source_record_ids": [
+          603,
+          605,
+          609,
+          618,
+          2609,
+          2612,
+          14959,
+          14960,
+          14961,
+          14962,
+          14964,
+          14977,
+          14978,
+          14979,
+          14980,
+          14982
+        ]
+      }
+    ],
+    "related_total": 1891,
+    "window_minutes": 60
+  }
+}

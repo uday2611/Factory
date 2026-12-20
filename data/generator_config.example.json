@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "batch_count": 2400,
+  "start_at": "2025-01-01T06:00:00Z",
+  "arrival_interval_minutes": 30,
+  "batches_per_lot": 4,
+  "samples_per_stage": 4,
+  "maintenance_every_runs": 30,
+  "maintenance_duration_minutes": 45,
+  "sensor_noise_scale": 1.0,
+  "scenario_weights": {
+    "normal": 0.60,
+    "A": 0.05,
+    "B": 0.05,
+    "C": 0.05,
+    "D": 0.05,
+    "E": 0.05,
+    "F": 0.05,
+    "negative_control": 0.10
+  }
+}

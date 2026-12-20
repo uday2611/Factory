@@ -1,0 +1,6818 @@
+{
+  "method_version": "rca-evidence-1.0.0",
+  "model_version": "10fb481fe55944736f1ecbd87592ca27f85fb106ea2dc6bae7aaa72bc6dc5e58",
+  "dataset_version": "d28cebcd8c4ef0297ad4f5317ca87fc7313a5c9d5a93d26be612250968296f95",
+  "heldout_batches": 480,
+  "matched_truth_batches": 480,
+  "observed_defects": 111,
+  "defects_without_planted_factors": 1,
+  "root_cause_metrics": {
+    "batches": 110,
+    "top1_accuracy": 1.0,
+    "top3_recall": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "top3_all_factors": 110,
+    "top3_all_factors_rate": 1.0,
+    "actionable_coverage": 1.0
+  },
+  "by_scenario": {
+    "A": {
+      "batches": 17,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 17,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "B": {
+      "batches": 17,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 17,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "C": {
+      "batches": 21,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 21,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "D": {
+      "batches": 15,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 15,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "E": {
+      "batches": 20,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 20,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "F": {
+      "batches": 20,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 20,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    }
+  },
+  "multi_factor": {
+    "batches": 20,
+    "top1_accuracy": 1.0,
+    "top3_recall": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "top3_all_factors": 20,
+    "top3_all_factors_rate": 1.0,
+    "actionable_coverage": 1.0,
+    "at_least_two_planted_in_top3": 20
+  },
+  "negative_controls": {
+    "batches": 43,
+    "any_hypothesis": 43,
+    "actionable_false_attributions": 1,
+    "actionable_false_attribution_rate": 0.023255813953488372
+  },
+  "predictions": [
+    {
+      "batch_id": 1921,
+      "batch_code": "BAT-f4a48a78760e592ea2359116b313cc5a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T12:44:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1922,
+      "batch_code": "BAT-bc045e1428bf56389a7904011e7fba70",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T13:12:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1923,
+      "batch_code": "BAT-9e4a7373e70b5f42b87c49f66032d3cd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T13:34:53Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1924,
+      "batch_code": "BAT-4e99faacbec05eb8ab18bb7291304c14",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T14:16:50Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1925,
+      "batch_code": "BAT-d9b879eaf15b5461bbd29793db278daf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T14:39:18Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1926,
+      "batch_code": "BAT-90a9ac47d8d4504680d957b77e1f9997",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T15:09:19Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.4369060694474508,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1927,
+      "batch_code": "BAT-fba3f1d1a6a15d86bcfb48048aa78cde",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T15:40:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1928,
+      "batch_code": "BAT-79edca275cd45affaba8619680e220ae",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T16:04:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1929,
+      "batch_code": "BAT-fd7a51dbed0d5b59a6b74481618da006",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T16:39:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1930,
+      "batch_code": "BAT-4b47e02cab465a388ca1ca269cf055c8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T16:59:31Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.14104971042012462,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.037672070515614525,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1931,
+      "batch_code": "BAT-162798c730c75e17a46b85fddbbdb8c8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T17:34:09Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1932,
+      "batch_code": "BAT-e3ab4c8ab4c6535985cc71874b4d04d0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T17:53:33Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6202078281902462,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 1933,
+      "batch_code": "BAT-d32a2d4ab53551e7bdb6a2202a3e3085",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T18:22:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1934,
+      "batch_code": "BAT-36a3ddac957c58e893749fa11c9c459f",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T18:53:39Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5870867346335106,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1935,
+      "batch_code": "BAT-4b15544e1ae55e348d4a18e90fb1df11",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T19:36:05Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.7185083018738851,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1937,
+      "batch_code": "BAT-df5ba28e0b6e53d9b19e161e421c409e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T20:18:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1936,
+      "batch_code": "BAT-724de97b94d3514b945858a73420b16d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T20:02:31Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.3201688553039188,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1938,
+      "batch_code": "BAT-bfa84387d51256dda9c22ac5b18b5437",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T20:56:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1939,
+      "batch_code": "BAT-5ce8c56981e85dc2acabb245b72137bf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T21:00:58Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.0367994025919962,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1940,
+      "batch_code": "BAT-34d8907b2bc752d5a7e3030bd5e1988f",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T21:53:26Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6034706964411386,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1941,
+      "batch_code": "BAT-5398769c877b5069b175865492b129dc",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T22:34:33Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.598357020017917,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 1942,
+      "batch_code": "BAT-52209b27973658e3acf4f801ab6ab933",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T23:08:23Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1943,
+      "batch_code": "BAT-cc925689336f5f5cbd3aa196b5be8aec",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-10T23:25:38Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1944,
+      "batch_code": "BAT-acba2c1b309f5df28872491579a1e2e2",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-10T23:26:46Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5912531913042294,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1945,
+      "batch_code": "BAT-2a0b1357b63b5ad095576a7af3f98765",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T00:02:39Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1946,
+      "batch_code": "BAT-c7c52dc9f8d7538c860eab40722520bb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T00:51:13Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.12906067319816442,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1947,
+      "batch_code": "BAT-ce0aee7055a95e1eb2c6d3509fe6af95",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T01:02:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1948,
+      "batch_code": "BAT-261b352a7ba45c77a9ed105e523bc450",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T01:34:39Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6967661750259488,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1949,
+      "batch_code": "BAT-55c7cf94f37e58238120ac4dc3ae9ca9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T02:04:26Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.046450724083943976,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1950,
+      "batch_code": "BAT-876437d386ce5f99927da540ecd8adf7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T02:35:08Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04083569576725742,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1952,
+      "batch_code": "BAT-ea78fd183ff85ee49f70f690ef900828",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T03:24:13Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1951,
+      "batch_code": "BAT-551e0b438c8c58cfaac74b253211faf5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T03:26:14Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1953,
+      "batch_code": "BAT-70832aa3faa25704aa3af4a5d39deffe",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T04:03:11Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5028095767511989,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 1954,
+      "batch_code": "BAT-40429aaf7ff156ff9b13c3e882d6d534",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T04:03:23Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04873714570775172,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1955,
+      "batch_code": "BAT-3aca7f297d1e564693fa2254051b02d5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T05:12:42Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1956,
+      "batch_code": "BAT-41932f65694d5c8f80353e4400948619",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T05:27:19Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1957,
+      "batch_code": "BAT-d22bdda2465659718936ea069e54eda7",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T06:10:23Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6623358825058917,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1958,
+      "batch_code": "BAT-8df3fd9ae5675f969efb8ce4bab1fda0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T06:41:58Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6215122616612588,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 1959,
+      "batch_code": "BAT-daa50872966d50cfa11be590d9aafecf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T07:23:22Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.03331817476698203,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1960,
+      "batch_code": "BAT-8e3d8ae9d8245c32bdac096d13f59cd0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T07:46:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1961,
+      "batch_code": "BAT-eca91bd2ab01549eba431b094c728bac",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T08:09:03Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.12925611996410502,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04292318334327475,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1962,
+      "batch_code": "BAT-a47e793cc4b15e50a4dd6f00fb64eafb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T08:38:33Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1963,
+      "batch_code": "BAT-ed5d49a0bd0e5a6890800f4113762168",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T09:08:21Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5997425530372035,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1964,
+      "batch_code": "BAT-f851f799ef6d57d6a3934faa486a1c58",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T09:24:59Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1965,
+      "batch_code": "BAT-54b952f1d71853e5a22c4e9aff7503ca",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T09:45:38Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.14338561306969325,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1966,
+      "batch_code": "BAT-9ff104adc74c5aff9959fde1b274ed9c",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T10:15:25Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.4735659135205821,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 1967,
+      "batch_code": "BAT-b9c44611b4c552268f4990315ae69638",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T10:58:27Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.32707795843208115,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1968,
+      "batch_code": "BAT-9bc3071ef13a5b62a737d67850839f43",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T11:34:55Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1969,
+      "batch_code": "BAT-a3a0db4d1a5b5d64880d841eaf2f0a4b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T12:18:54Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1970,
+      "batch_code": "BAT-5f5311198f8d5b12ba0c9680699c5284",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T12:42:12Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.049265946878400274,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1971,
+      "batch_code": "BAT-a4ca02249b9754c7b2aa06886cac7317",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T13:21:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1972,
+      "batch_code": "BAT-d550fff95803571ba34abe04066007e0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T13:21:42Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1973,
+      "batch_code": "BAT-1fe7c2420ee150d785f601bb01779eac",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T14:14:10Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6262839565047559,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.20653875937452015,
+          "actionable": false
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1974,
+      "batch_code": "BAT-c869887b10415d92806775681a047861",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T14:57:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1975,
+      "batch_code": "BAT-8b0e79e377035831b4a8fd41b5087adc",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T15:25:18Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6774307223986815,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1976,
+      "batch_code": "BAT-e44e2bec6abe54579fcc86545a498afd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T15:37:17Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6846893259904092,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.04416927702235429,
+          "actionable": false
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1977,
+      "batch_code": "BAT-c1dd7cec22005e05a144fe901df089bc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T16:07:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1978,
+      "batch_code": "BAT-4f4c0fdac387584c8171516233082d99",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T16:43:22Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1979,
+      "batch_code": "BAT-96d71571fde95cf7b8e6f0c1df5911c2",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T16:53:37Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1980,
+      "batch_code": "BAT-7eef49cd57f15eea8a3df3c45d473b68",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T17:54:34Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.14305103485308043,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1981,
+      "batch_code": "BAT-0fe2b91ded055ec49a939b4dfd841201",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T18:10:35Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.3124004600222969,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1982,
+      "batch_code": "BAT-6986e0cbb7475dec8ad11db49e3d704f",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T18:33:51Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5479697379057927,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 1983,
+      "batch_code": "BAT-97fc41ea684e5e8b82bb570d2677503a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T19:09:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1984,
+      "batch_code": "BAT-222c6ac5ecc1574ca566849f7ee0bebe",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T20:06:26Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1985,
+      "batch_code": "BAT-fd390bcee8f95d1594d75c7ee8b7cb13",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T20:23:53Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.024225297261958822,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1986,
+      "batch_code": "BAT-ab4c472c6c1855f1a789c0c05daa4a66",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T20:43:06Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.04764702180396545,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1987,
+      "batch_code": "BAT-e4369e2e8b2f546baf5315171338fd17",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T21:12:48Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6411672140558038,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 1988,
+      "batch_code": "BAT-c66c9d4cdbb25664807f70521069d0af",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T21:52:06Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.03795639975249747,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1989,
+      "batch_code": "BAT-cc95c76184aa503dac22ed9f357ed92b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T22:17:58Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1990,
+      "batch_code": "BAT-686a9afb568b5dcebe5002adfa9078fd",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T22:35:35Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6955766128276373,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 1991,
+      "batch_code": "BAT-d8c3d2bb065c57d499e8b8a78ad41e9a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-11T23:23:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1992,
+      "batch_code": "BAT-d3acba24f26857d0be3e5497e3f479d0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-11T23:42:52Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.557334380295041,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 1993,
+      "batch_code": "BAT-9bf26f96162157adac178aa8487fbea0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T00:21:14Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6677980919436072,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 1994,
+      "batch_code": "BAT-4521e01be1c7562aa3ffaf182171e017",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T00:54:36Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6053519393217509,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.5890004251285774,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 3,
+          "score": 0.5359326514845211,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "furnace_temperature",
+        "material_quality",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 1995,
+      "batch_code": "BAT-891180138fc95a368e055df714704deb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T01:05:14Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1996,
+      "batch_code": "BAT-f617919af6a751b29ac20ad0d970f09d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T01:36:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1997,
+      "batch_code": "BAT-6d724b801a435894984ad8aebdc44d1d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T02:13:23Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1998,
+      "batch_code": "BAT-8dc40dd6cc87536e9a2d116ac1fd54fc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T02:54:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 1999,
+      "batch_code": "BAT-e0de85361d6158c59b21c8d439800e58",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T03:00:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2000,
+      "batch_code": "BAT-74c63700859c55b3ad70147d91c28ba3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T03:24:07Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5813213627591366,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2001,
+      "batch_code": "BAT-47a388ec0b8053c483abab33f1f84ab4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T04:24:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2002,
+      "batch_code": "BAT-2b2962be9acd5be68bbaaa85cd9dff03",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T04:35:24Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2003,
+      "batch_code": "BAT-bb9a1362c1e350268d16a70bdb28162c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T05:15:55Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2004,
+      "batch_code": "BAT-af56d8c8633354d0b81fe1ef19ac014c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T05:57:18Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2005,
+      "batch_code": "BAT-e428b2b0c9ed5ca3935a3ac348699afd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T06:11:13Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2006,
+      "batch_code": "BAT-480aaa4b3e87550ea284e687b27c3fc9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T06:50:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2007,
+      "batch_code": "BAT-03899dd08b96517ea4bad5299a2f6d4a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T07:23:33Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.051097067598252006,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2008,
+      "batch_code": "BAT-43624c7f8bdb5273943c3b93ed538069",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T07:32:55Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2009,
+      "batch_code": "BAT-6c1191152716555999fc597cd2e8c416",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T08:14:33Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6062365899008676,
+          "actionable": true
+        },
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 2,
+          "score": 0.5696802486356828,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "furnace_temperature",
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2010,
+      "batch_code": "BAT-c8650b0e66645b61b27ca8d636f0b669",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T08:22:05Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2011,
+      "batch_code": "BAT-1c4078a44d905b88b7354e8d7ced52d9",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T09:04:09Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5965105229052782,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2012,
+      "batch_code": "BAT-adeda2b21fb359d3b7bc2d2b36d95baa",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T10:09:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2013,
+      "batch_code": "BAT-3000ed44bf5c5cbebd561f5800c9b886",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T10:06:23Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6453430828710243,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2014,
+      "batch_code": "BAT-8e3f5a4e02ea5fadb03229592527bb0a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T10:39:51Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2015,
+      "batch_code": "BAT-110b4e290a335c398a7df8c983fd2742",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T11:05:53Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.027043283898128614,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2016,
+      "batch_code": "BAT-719341a8de825f088e565c5139073db2",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T11:27:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2017,
+      "batch_code": "BAT-1864219c1b145f069f56120480377b10",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T12:20:25Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.45595228707517,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2018,
+      "batch_code": "BAT-296e9c5b5a9758f380b45af30d2ca9da",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T12:38:39Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.3118129840938554,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.13701330437502354,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2019,
+      "batch_code": "BAT-a23029b295d7594c8dcc28db57e9517d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T13:05:35Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.039139344521937076,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2020,
+      "batch_code": "BAT-c995d5f83e255b7d8f5bf563e0074039",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T13:44:51Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.6003505832960924,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2021,
+      "batch_code": "BAT-8f61f43f066153f385589131c70d174d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T14:01:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2022,
+      "batch_code": "BAT-5b61a406ffc8502e83c427663bac4606",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T14:49:29Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.03722614384826734,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2023,
+      "batch_code": "BAT-16730b9bc6265fbe823936ff48d2a2df",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T15:08:26Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.04756131058773709,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2024,
+      "batch_code": "BAT-ab96675938165b7da9243bf8ffc17b6f",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T15:35:09Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6150775114527899,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.5142375698976482,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "assembly_deviation",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2025,
+      "batch_code": "BAT-525d32c26e4057f1b5100c83d77ab69b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T16:11:23Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.14823944957647425,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2026,
+      "batch_code": "BAT-a9351071295859b1a9e88c782b3349e1",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T16:15:29Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2027,
+      "batch_code": "BAT-14458378c59d59c8beeae25c03fbf235",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T16:55:53Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6732676484100356,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.5886062615720608,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "assembly_deviation",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2028,
+      "batch_code": "BAT-42c82eea9766505ebd27ee89afd2b174",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T17:34:20Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2029,
+      "batch_code": "BAT-ab8d5c8a3c2c5b8f9cb4c3b71b6d01a7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T17:40:30Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.14009781848623273,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2030,
+      "batch_code": "BAT-f6d218861ec559088b2c2fc532ac9207",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T18:32:35Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6303817752437584,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2031,
+      "batch_code": "BAT-518374a6b280585c805f9ef88cb4cfd6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T18:51:51Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.12033165683781127,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2032,
+      "batch_code": "BAT-e96d718106bb5e67a3e2e234dc8f07a4",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T19:25:42Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6015526890678273,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5809922239303824,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2033,
+      "batch_code": "BAT-e8ef4f89dfe959169d02fe5ecd10af1b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T19:43:32Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2034,
+      "batch_code": "BAT-9487558e537e540fab9dbdc3e3b92345",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T20:28:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2035,
+      "batch_code": "BAT-cece23b9017c5e4e8fb69c338014030e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T20:54:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2036,
+      "batch_code": "BAT-54c0e3c8bfe15065aac9b2ecd4acf61e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T21:19:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2037,
+      "batch_code": "BAT-44e3b707dbdd5315a79a7702cb1ed9e5",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T21:54:33Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6627597654415881,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2038,
+      "batch_code": "BAT-63bcc12e77305ecc887c68a29ce15d8c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T22:02:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2039,
+      "batch_code": "BAT-e2d777ea2b175735afa4849f56aae9de",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-12T22:46:44Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5493861716975235,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2040,
+      "batch_code": "BAT-7360398c204a54bb961e9f34e778664d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-12T23:28:33Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2041,
+      "batch_code": "BAT-3fc6174067d4562ca6eb9786d9e81aab",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T00:03:54Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.42101835043679037,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2042,
+      "batch_code": "BAT-ccefac649462554887fdee04cfda754f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T00:35:10Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2043,
+      "batch_code": "BAT-c39cb79caf6156fc81f7e0b578b187ff",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T01:11:53Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.4798587140759287,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2044,
+      "batch_code": "BAT-3044c7c16de5570b8fe27b62c76827ef",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T01:25:48Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.12869807196140318,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2045,
+      "batch_code": "BAT-ad59ff67dee35022b5c7829e84abca2d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T02:14:20Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04243776641183368,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2046,
+      "batch_code": "BAT-82634cd88d9f5d209224ee55402becbf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T02:43:37Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2047,
+      "batch_code": "BAT-67deac54fbef5b8aa8ac6a1505d5cc0e",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T03:12:09Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.586428742858843,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2048,
+      "batch_code": "BAT-001206ca41e25e28b14587bdb76ca39c",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T03:50:17Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.48169334286106863,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2049,
+      "batch_code": "BAT-b245490ca7f05005b3796ea1bd70f388",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T03:54:54Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.29720871943303917,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.03251095698651763,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2050,
+      "batch_code": "BAT-4fa53f112d725670ad12a5922410633d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T04:52:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2051,
+      "batch_code": "BAT-eae4bd89f754527ca4b78383816aa5a4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T05:22:05Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2052,
+      "batch_code": "BAT-d826d1cfc90654a09ad2e6860ecd973d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T06:08:10Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.3898259016748063,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2053,
+      "batch_code": "BAT-19fdf53dfd6b51309aa0d265106528a7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T06:22:23Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.05775303238237033,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2054,
+      "batch_code": "BAT-734e30d54d9e576fade3487dd3a90cbd",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T06:39:20Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6831154293586795,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2055,
+      "batch_code": "BAT-4729fcf33d005851b9d92e67add60b56",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T07:18:40Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.05610853623579297,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2056,
+      "batch_code": "BAT-edb83df39ab45dfb8c03319e434010ad",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T07:40:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2057,
+      "batch_code": "BAT-45e415508b2650e59f8170fdb6819f01",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T08:00:45Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6852414534726685,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.026553981327696596,
+          "actionable": false
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2058,
+      "batch_code": "BAT-cc733ccd24d1573ba02d928f9d98812a",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T08:36:07Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6671224495351316,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.6221535276967425,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "furnace_temperature",
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2060,
+      "batch_code": "BAT-7044c77696595a55b5c985f96feb1b8e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T09:13:18Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.575652593822086,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2059,
+      "batch_code": "BAT-27e284e2613958aa8c5f314e3eb12d35",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T09:27:54Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2061,
+      "batch_code": "BAT-358c71ce998b5d1ea084e8683c24e616",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T10:13:24Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2062,
+      "batch_code": "BAT-1647ede03c2e5b3089fad12e50775316",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T10:32:16Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5955451619423657,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2063,
+      "batch_code": "BAT-f1480d2d11b7515294cd4b61174624f0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T11:06:01Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2064,
+      "batch_code": "BAT-11aafbf47be759229517e037a30e564d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T11:43:10Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2065,
+      "batch_code": "BAT-fee8860ae696542383ee72204294d704",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T11:54:25Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.03736403697191303,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.03411237472360298,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2066,
+      "batch_code": "BAT-01b41f6acd275d45bfe6d3feff0c8e9d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T12:13:30Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5847323652113406,
+          "actionable": true
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.04932715452105114,
+          "actionable": false
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2067,
+      "batch_code": "BAT-cf8d6b23e9aa56799d38b5af9d6b06b1",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T12:49:46Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6343836205720095,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.0371031608354755,
+          "actionable": false
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2069,
+      "batch_code": "BAT-c372161f8a2c57caabf4dcd425578a3d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T13:29:59Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.3271335187739939,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2068,
+      "batch_code": "BAT-fe73edc20af95c6cb5f47f71d677e0ed",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T13:35:39Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2070,
+      "batch_code": "BAT-ff1222cf37305a6f9d18f2f84345f6d0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T14:36:26Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.06776271650383942,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2071,
+      "batch_code": "BAT-2c9b718b3c0f5d388248bcc165c64bfc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T15:09:57Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5173969804640913,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2072,
+      "batch_code": "BAT-76142e18e8f2525dbd7143cdaa6f3646",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T15:44:57Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6831576184714806,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2073,
+      "batch_code": "BAT-8f3ce061d6945e5b95ff53bd6a2af475",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T15:54:26Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6161298275487883,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5707020384383936,
+          "actionable": true
+        },
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 3,
+          "score": 0.5677754183999669,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "cooling_rate",
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2074,
+      "batch_code": "BAT-1fae5339cda35f19889e23aaf44c0182",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T16:16:00Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2075,
+      "batch_code": "BAT-3819f5220c3a5dc996e54ad7fbddd8e9",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T16:42:41Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6080971731185552,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2076,
+      "batch_code": "BAT-63f3a3611aec5f7eb306867032a86dd9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T17:32:28Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2077,
+      "batch_code": "BAT-20932eaee20c54478843ceafc2e5b40d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T18:02:12Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5723991350177483,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2078,
+      "batch_code": "BAT-4e3589f5e8ae5e23aef9c71622cc4356",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T18:27:44Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04299773828207424,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2079,
+      "batch_code": "BAT-4bc711bcc14a5c80a16458940e20f853",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T19:24:05Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.346562849094762,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2080,
+      "batch_code": "BAT-f44ae17fac9158ddb47697c78b944e1e",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T19:30:07Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6588225579496739,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2081,
+      "batch_code": "BAT-1a64c458d6c7599890357ce701391bb6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T20:13:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2082,
+      "batch_code": "BAT-2e5d316945605a2c8687a201c022202f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T20:27:59Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.03734292070219671,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2083,
+      "batch_code": "BAT-02cb035f61845bddab9f2d6a7abf0bb0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T21:15:43Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2084,
+      "batch_code": "BAT-8d75af767a4c5bcbb7bd43a6e1db7a53",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T21:25:11Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04547355390014645,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2085,
+      "batch_code": "BAT-a2770ac7416158c0bc1526357ba7baac",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-13T22:13:43Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5228752680000823,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2086,
+      "batch_code": "BAT-b83c7ae471e95e4696713cef375c565d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T22:36:59Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2087,
+      "batch_code": "BAT-0c928550e6ca53e1b85e0581bee6f426",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T23:06:05Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.13204124041525553,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2088,
+      "batch_code": "BAT-89ff8934d9bf5d3d84ee0826d3218763",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-13T23:50:37Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.0704675244810303,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2089,
+      "batch_code": "BAT-c7abfbd7df3d5097ac234adaf6558164",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T00:31:17Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.686019176973027,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.4797876790262166,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2091,
+      "batch_code": "BAT-ab88e73ca18651848f23a50edeaedcbd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T00:48:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2090,
+      "batch_code": "BAT-84af9f3d4df55d45b378e551f3b03c9f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T00:49:02Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2092,
+      "batch_code": "BAT-0eb133aadac5568980aab4b803dd2bfe",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T01:30:25Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2093,
+      "batch_code": "BAT-1d0fa636d73e5f91bc8e527d64313197",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T01:39:36Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.561240099446164,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.48427837209085206,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2094,
+      "batch_code": "BAT-161e554c75545f55be4c5c00c5ee46f4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T02:18:42Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.4908135764870903,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2095,
+      "batch_code": "BAT-b8a1b81542485521bf7de90c4d318070",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T03:08:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2096,
+      "batch_code": "BAT-cf68b5ed89615a82b529398e408b770f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T03:14:43Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.13491922937041861,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2097,
+      "batch_code": "BAT-b45a4263023c5550b6bdb38dd2d55704",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T03:56:39Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6765751185842684,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2098,
+      "batch_code": "BAT-c9e1fa5f02de5beab9efd98aaea7b921",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T04:00:27Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5715223660920667,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.059507324355978816,
+          "actionable": false
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2099,
+      "batch_code": "BAT-d7c2c33dd0475f7f9da74f6c4fb4111d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T05:03:50Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.31033427750951387,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2100,
+      "batch_code": "BAT-9be71f24a2a85ba59dc32f7ee857a1e5",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T05:33:30Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6465587928690494,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2101,
+      "batch_code": "BAT-c735ffbe949456db847ec36fd0e6f8b3",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T05:48:08Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6099189902370491,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2102,
+      "batch_code": "BAT-a26b813a40585fed8ee80eef622a7727",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T06:21:45Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.043042515563354235,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2103,
+      "batch_code": "BAT-28b0a352f29c59f39c121db42a54c5d7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T06:53:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2104,
+      "batch_code": "BAT-fd2dd128059e5b32bbcda29023873c35",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T07:01:28Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2105,
+      "batch_code": "BAT-547f2c51710e5f48935ea959f5ce669f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T07:50:11Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.053900119544373806,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2107,
+      "batch_code": "BAT-38a5c766d56f5bf692fc9c29c207e9ef",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T08:37:09Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2106,
+      "batch_code": "BAT-00f57d8776ec594099a8f1d0d378bfc1",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T08:36:01Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2108,
+      "batch_code": "BAT-069399a66ec55e2da52031661828d9c5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T09:25:28Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2109,
+      "batch_code": "BAT-e2efad0c70da50bebf4bcda75f9d5f58",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T10:04:09Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.63736689506943,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2110,
+      "batch_code": "BAT-ca62e9ad8ea95df68974f83137d480aa",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T10:11:10Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.0698946344402789,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2111,
+      "batch_code": "BAT-6a92a01f422c5c28bae6b7d9178573e9",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T10:29:36Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6290561063986461,
+          "actionable": true
+        },
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 2,
+          "score": 0.0661580480135724,
+          "actionable": false
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 3,
+          "score": 0.06232168938569255,
+          "actionable": false
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2112,
+      "batch_code": "BAT-26884368a8e45657ad0c3c241b7279be",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T11:10:03Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.4944522603921723,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2113,
+      "batch_code": "BAT-482277d5b2c25b1ea4d2a7e9be9e31c7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T11:40:14Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2114,
+      "batch_code": "BAT-cb0e0f6eb72d5a46881c77e16db1cd08",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T12:12:08Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2115,
+      "batch_code": "BAT-eb37719cc5545613b5ce9d60a049c437",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T12:31:50Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5598059106763257,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2116,
+      "batch_code": "BAT-7ba4724c36065ee480fed5ba556987c6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T12:46:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2117,
+      "batch_code": "BAT-db5f7198d24756bb93c1bb8904dc909f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T13:26:24Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5759029781175438,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2118,
+      "batch_code": "BAT-a652ea48e9145b80806997ccd98f9812",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T13:55:37Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6261574653923522,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2119,
+      "batch_code": "BAT-ab8e9ef36b3b5783b58ff47058d8f04a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T14:19:08Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2120,
+      "batch_code": "BAT-2ab1483ebf1b511c91fa928693ced75e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T15:07:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2121,
+      "batch_code": "BAT-04edc326e4a35d7c9db9f99e58d90543",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T15:49:38Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.05958976240276197,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2122,
+      "batch_code": "BAT-0cbaed599ed155d68d005711f06b1aa6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T16:17:48Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2123,
+      "batch_code": "BAT-ab38e8c693f65596af84000b8ee124e0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T16:25:51Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2124,
+      "batch_code": "BAT-24136c90df2b59d5abf7e1916a7057fa",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T16:48:53Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.34382666146675306,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2125,
+      "batch_code": "BAT-1e6b3d2cffc25bcb87765fabf6b074ae",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T17:36:09Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2126,
+      "batch_code": "BAT-d43221cfe08251228d2274f25697174e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T18:08:53Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2127,
+      "batch_code": "BAT-97fba74f9e955a7bb76b6c8cbf6946a3",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T18:39:37Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6367911460886964,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2128,
+      "batch_code": "BAT-a59ee5b5fad359d0af627f4a9ee5bac1",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T19:03:28Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5987249483689064,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2129,
+      "batch_code": "BAT-c5d401c42c3357218fa72439fcd639e5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T19:54:38Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2130,
+      "batch_code": "BAT-50b0a9bb83e35850818b8837e3bddd3b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T20:08:46Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2131,
+      "batch_code": "BAT-de6543b5eb425038b68e33a652b4912d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T20:24:38Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2132,
+      "batch_code": "BAT-a196bd91e5e65572900d76342067973f",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T21:07:39Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.7099825023720471,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.6082597813673438,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 3,
+          "score": 0.5121155127673813,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "machine_wear",
+        "material_quality",
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2133,
+      "batch_code": "BAT-a5d1761fef9d573caa63406934fade36",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T21:53:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2134,
+      "batch_code": "BAT-af5164cef5235eefae4da94bf2ac1e2c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T22:12:51Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.06995041636055249,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2135,
+      "batch_code": "BAT-8bb95d3d5deb54c3a81e888cb896064d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T22:13:54Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2136,
+      "batch_code": "BAT-83529631afab53aab59f927bf1fc5846",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T23:26:43Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.1447671487722739,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2137,
+      "batch_code": "BAT-5bf2d9d1947a56218b38de57834c2345",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-14T23:27:22Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.09193081222604026,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2138,
+      "batch_code": "BAT-4ef70a54f91f510f885c19a0fea57227",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-14T23:53:54Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.7042229850811851,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.06427068760555278,
+          "actionable": false
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2139,
+      "batch_code": "BAT-4c7c9899d10e515cbf555d1e2d1b14b3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T00:41:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2140,
+      "batch_code": "BAT-65e2714a0cdf5f23a93c09c1d16c6ae6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T01:10:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2141,
+      "batch_code": "BAT-4c733e2751fb542f9d8088f191bcc158",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T01:39:57Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.1328007306379106,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2142,
+      "batch_code": "BAT-525f8f1e5bb756b1b7d6881bd655cdf2",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T02:10:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2144,
+      "batch_code": "BAT-cfbcb786725752a19339cdc1a2dac3d9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T02:50:01Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5868293440975357,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2143,
+      "batch_code": "BAT-a5ec795c1fb952588e85a488aab197d8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T02:51:58Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.15416091994158068,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2145,
+      "batch_code": "BAT-f2b3144b08e455e080cd073de7af9f74",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T03:31:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2146,
+      "batch_code": "BAT-df4f196c578a5c49820a9841f31d1266",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T03:57:56Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5048010580156893,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2147,
+      "batch_code": "BAT-cb6cb492a447533e8bb530cf9ae70ac5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T04:50:33Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2149,
+      "batch_code": "BAT-3bff906d0db95bc7b42a854ef4e54f61",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T05:14:42Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.32324095733266045,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2148,
+      "batch_code": "BAT-ae5cb2fca47f544c8807dada57a2f531",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T05:22:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2150,
+      "batch_code": "BAT-e1b9bb95c73a5ca69550cfcadaf83ec8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T06:14:16Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2151,
+      "batch_code": "BAT-804f561bbe0c518da9990badcd27dc69",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T06:57:42Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2152,
+      "batch_code": "BAT-231dfd1a4ba6559b972d602de4d65961",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T07:04:32Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.588009054410366,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2153,
+      "batch_code": "BAT-b57d7e14e03f5802ab54ab6d03461903",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T07:26:38Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6215025518408704,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2154,
+      "batch_code": "BAT-e23477474815536aad72b9971fbf4067",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T08:05:18Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.1464827178314506,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2155,
+      "batch_code": "BAT-0808702f69015cab92282baee1ce593a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T08:53:44Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2156,
+      "batch_code": "BAT-72a181e81e1b50db98c77ccbe641dacf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T09:36:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2157,
+      "batch_code": "BAT-03ef34045cbe5c399cf78bd1bf96d1b4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T09:48:53Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.143967865768785,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2158,
+      "batch_code": "BAT-0b2a311efd335f3bba09e767107d90da",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T10:25:36Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5834227331072116,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2159,
+      "batch_code": "BAT-0f6c05a4b5ad5b4e9ea896052ce11caf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T11:04:44Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2160,
+      "batch_code": "BAT-cafac8a280595d9ab6b576462d46f32b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T11:33:18Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.06540391229969471,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.04909797690359887,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2161,
+      "batch_code": "BAT-461052ff3df855e98d8dbc509d8e19b0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T12:01:19Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.037349392442486126,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2162,
+      "batch_code": "BAT-a01be1a60899524d95b46ea63d294518",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T12:44:12Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2163,
+      "batch_code": "BAT-33fc24c86641559cb73d8059e4e3b673",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T13:17:53Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5994184082773955,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2164,
+      "batch_code": "BAT-977caa3d8d4c5050ac36d14e42664242",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T13:30:20Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2165,
+      "batch_code": "BAT-88327bac368159d08a0d02432b2a3c66",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T13:53:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2166,
+      "batch_code": "BAT-6389be35d2b75b748ed0119fc4214909",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T14:39:12Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2168,
+      "batch_code": "BAT-888ac8c8ba0052bdb7d60573bc366131",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T15:20:00Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6564948141963635,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2167,
+      "batch_code": "BAT-c8421fa532675a14a1eb84bc27756e4a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T15:30:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2169,
+      "batch_code": "BAT-ff87eade3124578ab4ef3f74d8ba6f68",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T16:16:05Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6611410978731418,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2170,
+      "batch_code": "BAT-8149773a5c6c5d81b34ea0a42a5713e2",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T16:34:37Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6561223923950575,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2171,
+      "batch_code": "BAT-239035df8d725fa2b27830644e8d5072",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T16:56:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2172,
+      "batch_code": "BAT-c134c85e49d45d938d18a70dabfb1f6b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T17:24:37Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2173,
+      "batch_code": "BAT-9309b32c255f5684a8b4ea8f3ba938ff",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T17:51:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2174,
+      "batch_code": "BAT-0c30de17c7c857d694b6c5d546bde91c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T18:23:21Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2175,
+      "batch_code": "BAT-1f785afc658d5d9ca9aad0cd522d4247",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T18:44:30Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5783390381858097,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.047989854122367316,
+          "actionable": false
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2176,
+      "batch_code": "BAT-061dd824f138591baba30226b00dc275",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T19:29:12Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5954924298117573,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.05437455315235863,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 3,
+          "score": 0.04683365196222648,
+          "actionable": false
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2177,
+      "batch_code": "BAT-fd87e9290a2d528ab861a4d6957f906c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T19:57:02Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2178,
+      "batch_code": "BAT-e580d19174c45410a704c87f701803e8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T20:18:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2179,
+      "batch_code": "BAT-23ba1d89654b570295f6a465b25a7e56",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T21:11:04Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2180,
+      "batch_code": "BAT-0bca9fef458b57878b39aa419284da3f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T21:12:10Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5370135578804357,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04539692528152122,
+          "actionable": false
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2181,
+      "batch_code": "BAT-c73aaa7dcd5d5a549b991a5938e0c7c9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T21:36:59Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2182,
+      "batch_code": "BAT-b81b9fefc6c4577a870b08e4288b476f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T22:30:04Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2183,
+      "batch_code": "BAT-ca823c3abf1c51fc826a4502e59eaa4d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-15T23:27:25Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5505724255960112,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.05485946704077326,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 3,
+          "score": 0.04242779718391884,
+          "actionable": false
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2184,
+      "batch_code": "BAT-9551eb9bd6ec506ba5fe8006cdd64a90",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-15T23:32:47Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.37667668453784203,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2185,
+      "batch_code": "BAT-05b53df7ce6c526ebffdd660806ee708",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T00:08:23Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2186,
+      "batch_code": "BAT-85bf72331f2f53a7a39667e7ac792808",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T00:49:31Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.7153951556168118,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2187,
+      "batch_code": "BAT-2a60fe80ba415f9f8180428da4229ff6",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T01:10:52Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5439841243193799,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2188,
+      "batch_code": "BAT-ecbf017f2788572f97e652f02059a3dd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T01:28:52Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.14899832485089848,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2189,
+      "batch_code": "BAT-9eb2c4443ce35f1d9e7ab3aa5b9e7ef8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T02:18:37Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2190,
+      "batch_code": "BAT-725bf1a4fe4859e48c52be924fce374a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T02:26:58Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2191,
+      "batch_code": "BAT-cb97d93f24865127ac92104683d76d5e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T03:18:05Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2192,
+      "batch_code": "BAT-9d7d09bf35f953e1998af9cda107fb47",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T03:34:42Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.044005039612366015,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2193,
+      "batch_code": "BAT-6a12a9a62b0d507dbfc00bad4cc95b5b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T04:05:49Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2194,
+      "batch_code": "BAT-7d0c820befb556c98f5fd22ade10d7ed",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T04:21:06Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.1406567967056304,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2195,
+      "batch_code": "BAT-efb7a2af41465aa8a9ecb6aae32f55f3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T05:11:38Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.05121309910719885,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2196,
+      "batch_code": "BAT-1a490be811e353a28cf281cab58b29fd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T05:34:52Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.15365836292046353,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2197,
+      "batch_code": "BAT-99b7c5f7cb2151a5b91c990826f09569",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T06:29:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2198,
+      "batch_code": "BAT-c1ba896a7f34511c9c3cb72f5c8f3385",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T06:52:49Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2199,
+      "batch_code": "BAT-148892f2a5025b19b6f3c043fed07df1",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T07:26:15Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6636346591244237,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2200,
+      "batch_code": "BAT-d60ec22ff3e45bc68edd1ea1d7d22552",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T08:02:34Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6510077412514145,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2201,
+      "batch_code": "BAT-d392f8803db8595087a4d6597940b9e8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T08:16:14Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6179410760963677,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2202,
+      "batch_code": "BAT-1ce4473c7ca25389a30ec298866fc48b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T08:21:19Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.06649759666932062,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2203,
+      "batch_code": "BAT-6a24d0a122785b15a2fc9111bd4b32c6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T08:57:00Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.46832453559960574,
+          "actionable": true
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2204,
+      "batch_code": "BAT-d6b9c84030bf592f8bf7e5dec9f5a908",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T09:49:13Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2205,
+      "batch_code": "BAT-bb4ca6214cd356c2beb151b6e1192140",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T10:33:21Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5300022722877462,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.058087965704282,
+          "actionable": false
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2206,
+      "batch_code": "BAT-e34565cf294055758cbb3b11f2ed1004",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T10:34:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2207,
+      "batch_code": "BAT-215abc629f9b58d3a11adf470bb8dd51",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T11:03:57Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6781067253163846,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.6654854697864399,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 3,
+          "score": 0.5197767370397092,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "cooling_rate",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2208,
+      "batch_code": "BAT-d9d9563c1cba56ae878df19c5914f1cc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T11:59:15Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.03340230500467008,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2209,
+      "batch_code": "BAT-df438490d2335d6ebd8c5dd614e77390",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T12:18:59Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.12365595860852963,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.0560874075987162,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2210,
+      "batch_code": "BAT-dc6d409bcd1c57c9adecb567939dce5a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T12:29:22Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2211,
+      "batch_code": "BAT-bf74ed791edd5981b4099247d46a4d4b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T13:21:31Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.14015936188549527,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2212,
+      "batch_code": "BAT-33766131166f5f88b6295ba3974a74e8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T13:28:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2213,
+      "batch_code": "BAT-5f057ac3fa7651b59dcc77a8e409d5bc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T14:07:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2214,
+      "batch_code": "BAT-8d402b95b0b359d89c08180c4862fd0a",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T14:33:03Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5949382517416262,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5906962063454019,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2215,
+      "batch_code": "BAT-bc1046b39ba05f4d92250eb893543357",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T15:32:21Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5949808044967562,
+          "actionable": true
+        },
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 2,
+          "score": 0.5862919602796708,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "machine_wear",
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2216,
+      "batch_code": "BAT-f68bbcc0394a51a7aec3b3d940743fd3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T15:47:20Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2217,
+      "batch_code": "BAT-db00b90c875156a6a3ba54a6162f3aa7",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T15:57:59Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6834666437003386,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2218,
+      "batch_code": "BAT-ee6babbc810e5bc291f477fb13fd6169",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T16:58:57Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2219,
+      "batch_code": "BAT-d45a059af1af54a0bdd8b70eb0bbf514",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T17:14:21Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2220,
+      "batch_code": "BAT-7cc025793c405fa9b7fd39981fc18721",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T17:33:24Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2221,
+      "batch_code": "BAT-e1af0a476d6f509195a7766694d6d465",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T18:06:53Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2222,
+      "batch_code": "BAT-5a8274af7e975c2a8c6b5b77f42475ac",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T18:43:25Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.15659290411591753,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2223,
+      "batch_code": "BAT-5a2be4650ae15944bac125238453440b",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T19:09:58Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.6343268592082288,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2224,
+      "batch_code": "BAT-334e7a72b7ef59ccb98f022bccb3f47f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T20:04:26Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2225,
+      "batch_code": "BAT-ccbda7b1533f5631b409744e05e9bb7f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T20:17:43Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2226,
+      "batch_code": "BAT-19954e488b1653aca85256cfb81f5142",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T20:48:51Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5592022022513754,
+          "actionable": true
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.35407050713192006,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2227,
+      "batch_code": "BAT-8e8b04714ce55e119ff345e598f1ad13",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T21:29:01Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5479092267427984,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2228,
+      "batch_code": "BAT-aa87cce250b5591eab7837cbf5212223",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T21:47:21Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2229,
+      "batch_code": "BAT-bab9663d971b57608c551a850b9d27e2",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-16T21:56:28Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6566959178537166,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2230,
+      "batch_code": "BAT-130684b932855357b8efd9b13528bcc3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T22:34:47Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.05938424892453425,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2231,
+      "batch_code": "BAT-1228db133d1a54fb862331775f531ad0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T23:01:02Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2232,
+      "batch_code": "BAT-3c473c9e997a55d589973909e91a381a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T23:34:12Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2233,
+      "batch_code": "BAT-4b83c69c39175cd0ace7e4276b4505d8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-16T23:52:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2234,
+      "batch_code": "BAT-85c546c169f85334b75580b632417029",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T00:17:55Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5694921495790238,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2235,
+      "batch_code": "BAT-e110513d6bd155cab2a6c492c559b279",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T01:09:10Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2236,
+      "batch_code": "BAT-c249072ffb5d51869138db8f01a5667d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T01:40:37Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5079005816744799,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2237,
+      "batch_code": "BAT-63d36db1b68e5d0ba46cdb5af2777f69",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T02:25:14Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.04559198768277764,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2238,
+      "batch_code": "BAT-f84dd35032bc55d49d3432c58d2117a5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T02:47:44Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2239,
+      "batch_code": "BAT-d9799c1ec21d535eb0b987a266f698cd",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T03:06:36Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6833477638152758,
+          "actionable": true
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.6594758614431085,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 3,
+          "score": 0.643569565127892,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "assembly_deviation",
+        "machine_wear",
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2240,
+      "batch_code": "BAT-43d40a191b8c5ecbbfd218625cea0d8e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T03:32:08Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.14176114675263263,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2241,
+      "batch_code": "BAT-3debda8d65bb5418a8fabb3454ed1ade",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T03:50:25Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2242,
+      "batch_code": "BAT-f1afa705225a510bbec780c41c852870",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T04:21:06Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5619941416445166,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2243,
+      "batch_code": "BAT-aa1365ce96745bf291863d834246d9bc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T05:12:22Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.12598808375548487,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2244,
+      "batch_code": "BAT-97f199dc0ed1560dae849f16849a657a",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T05:37:54Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6792089839640945,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2245,
+      "batch_code": "BAT-b64e8d4ee0765cd68ed286dd7c204dc3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T06:16:22Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2246,
+      "batch_code": "BAT-a23de79bb41953458fc7f0a82cb1d7a0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T06:22:34Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6510936928497545,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2247,
+      "batch_code": "BAT-f288163554bc5f8ba2d6b48b0f016fb3",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T07:08:47Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2248,
+      "batch_code": "BAT-69bbca92248e55fc85c7144b07e84047",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T07:31:57Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2249,
+      "batch_code": "BAT-b6b43a24b2d25bb69e3aae940a793bc7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T08:27:17Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.045724119273725966,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2250,
+      "batch_code": "BAT-9c0c8799a74559b78f77ea21f0ed6a7d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T08:41:01Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2251,
+      "batch_code": "BAT-4989a136d3df5b61bcfb32066042bf36",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T09:11:42Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.3375660264067067,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2252,
+      "batch_code": "BAT-3599f6be1c5e5422afb49ed6cb09e9c2",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T09:54:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2253,
+      "batch_code": "BAT-d26b5a22a8e15d6daa4a74ea695a644c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T10:03:37Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2254,
+      "batch_code": "BAT-0d6178b64b4b5191a21d698daaddf189",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T10:26:44Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5924012149818233,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04276712378433592,
+          "actionable": false
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2255,
+      "batch_code": "BAT-086b22836cc758da801ced3903a6410f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T11:03:50Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2256,
+      "batch_code": "BAT-33147a950ff35ae6bd9a3f27563388d7",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T11:51:00Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6584052324556048,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2257,
+      "batch_code": "BAT-114016afcda953458ded6b5cd814437d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T12:14:12Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6680126621378233,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2258,
+      "batch_code": "BAT-58749d9c151956cfaee048523f54910f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T12:29:28Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2259,
+      "batch_code": "BAT-8ba55cb3766d51698247f57be0d21fdf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T13:09:14Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2260,
+      "batch_code": "BAT-ed4972b87e2b59799789cdc092f23ae6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T13:38:40Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.0556307056274937,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2261,
+      "batch_code": "BAT-e0dbe31a276157ce89dae80fd115aa6b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T14:38:36Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.1385372623602709,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2262,
+      "batch_code": "BAT-9af21a63e50b526783063f2343c7e1a1",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T14:50:41Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.05529781498607772,
+          "actionable": false
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.04938258204886744,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2263,
+      "batch_code": "BAT-3daec699cb17586ba951b009b4f23f9b",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T15:30:27Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6875189161079839,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5241589099005215,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 3,
+          "score": 0.05681001717477275,
+          "actionable": false
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "furnace_temperature",
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2264,
+      "batch_code": "BAT-fb652754d4d158829589922f825c8302",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T15:38:22Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.1412173051581618,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2265,
+      "batch_code": "BAT-5a4f4ef033f5595aa961e24746dc978d",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T15:54:23Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.49756141751191013,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2266,
+      "batch_code": "BAT-36b8c76651ab5890b402837cc8fd806b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T16:25:38Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.05890479054473337,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2267,
+      "batch_code": "BAT-2342b2a6fae95f50a33f550d78882a18",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-17T17:21:23Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5921648297193692,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5920770525187099,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 3,
+          "score": 0.5430931071218238,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "assembly_deviation",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2268,
+      "batch_code": "BAT-a8f69d7366ac50038a53e05a33aab029",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T17:30:06Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6291500808518706,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2269,
+      "batch_code": "BAT-3eb3ae9a72c551c494d797a0f11f5f68",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T18:02:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2271,
+      "batch_code": "BAT-0b2675d8fa1d5d6aba21be81ca6dac71",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T18:49:28Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.04092679147155855,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2270,
+      "batch_code": "BAT-a652bf78f1be55fca41d1cefe3e1a75b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T18:55:38Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5289996619951208,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2272,
+      "batch_code": "BAT-fee2bfa331f1536ca3930b51d228c800",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T19:40:30Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2273,
+      "batch_code": "BAT-9249be8400385cdb8c5351e54b2df3e9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T20:20:16Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.13959941878676005,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2274,
+      "batch_code": "BAT-af46389d8cbf5293a3439b68c2d6955d",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T20:29:40Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2275,
+      "batch_code": "BAT-be67c5759b865dd7be792bb9d323ecfd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T21:06:04Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2276,
+      "batch_code": "BAT-f54eecd27c525b018a92c402ecade432",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T21:29:19Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2277,
+      "batch_code": "BAT-6141e1def10155cdb6491c497b9fb88a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T22:16:04Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.04986928236048801,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2278,
+      "batch_code": "BAT-4c89b688358e5fcaadaf2ee5b936cf21",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T22:42:59Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2279,
+      "batch_code": "BAT-7e2544c2ff0d5ae3af37fef4923039ce",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T23:36:18Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2280,
+      "batch_code": "BAT-020f1c10369b5c2fb8f5a4c60e766e02",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-17T23:54:57Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.05429174102799548,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2281,
+      "batch_code": "BAT-6edfb879cbeb5c8db26bc99249919938",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T00:17:21Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.599712314073599,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.5318086662093984,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "material_quality",
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2282,
+      "batch_code": "BAT-355bffd2350956c591084f4feeaa273c",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T00:32:07Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.7200997584962324,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2283,
+      "batch_code": "BAT-be8b80b0f822504789c96d156a153e92",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T01:02:06Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6422256441704046,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04359814312406039,
+          "actionable": false
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2284,
+      "batch_code": "BAT-d84c852f81ef57e3987ad7437f6b4361",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T01:28:40Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2285,
+      "batch_code": "BAT-dca973e0c1265c709d68dc09652ac649",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T02:04:47Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2286,
+      "batch_code": "BAT-504bb909685653b1b22d25bf5c3c1823",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T02:28:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2287,
+      "batch_code": "BAT-bb898d650b75586d8c0e00da0e34f3dd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T03:18:36Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.14397451625372962,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2288,
+      "batch_code": "BAT-4fa5f819218150a5a3a45461f1d586b7",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T03:50:48Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.49145618283445097,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2289,
+      "batch_code": "BAT-f4e0452ed8295a3e8493f8cc5dd4fd1a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T04:22:07Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2290,
+      "batch_code": "BAT-49bc554b4ca35b53a95ea5cda6b1c6ee",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T04:44:45Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.14061489009981856,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2291,
+      "batch_code": "BAT-e02b3c592afd592ba30e002cd448fb42",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T05:22:49Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.15420174015588758,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2292,
+      "batch_code": "BAT-cd3240d92c0c540d860d4eed5c40ec29",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T05:31:32Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.48712897381996917,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2293,
+      "batch_code": "BAT-52efcaeb67c85ea89023860231101be1",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T06:26:29Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2294,
+      "batch_code": "BAT-c05c0d5827d856afbb01e74ba0b6a43e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T06:55:23Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2295,
+      "batch_code": "BAT-187affa6d5e35e7eb3fe1ed5a302d8fc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T07:19:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2296,
+      "batch_code": "BAT-633d4c79b84d5465aaffc66e5a058741",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T08:16:01Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.14967626819519309,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2297,
+      "batch_code": "BAT-aeb760acc53d592bb33cae17749a6a92",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T08:36:53Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6540523348325505,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04409628065588011,
+          "actionable": false
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2298,
+      "batch_code": "BAT-503583ff6f0b5fa7b1f16db9bf3860ef",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T09:04:58Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6389514303188782,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2299,
+      "batch_code": "BAT-bb0eb542bc495ad7af8e75916e2468c8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T09:29:44Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2300,
+      "batch_code": "BAT-057bccef255054c5b33395dbb7659f76",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T10:11:23Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.6152900218626243,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2301,
+      "batch_code": "BAT-c95c90c6c90e537d93ac044897f972e5",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T10:48:26Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.05251725236998549,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2302,
+      "batch_code": "BAT-4dbb8170b54254e2961b9d16a36a093a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T10:54:04Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2303,
+      "batch_code": "BAT-94b3721bd96254fdae96d67b7f6b9823",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T11:24:54Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6063763020165335,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2304,
+      "batch_code": "BAT-5fc35600801a55bd9a8580d7dae6ede0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T11:50:39Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2305,
+      "batch_code": "BAT-81d6272a7b4f55dc8d9f92ebf1b3d0fb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T12:17:48Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.050006294118851075,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2306,
+      "batch_code": "BAT-d0c59dd14111517d98461ecf97d738e2",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T13:25:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2307,
+      "batch_code": "BAT-0309043ee7f55960a205d599c5e404ea",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T13:35:18Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.13380789011803162,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2308,
+      "batch_code": "BAT-9e4588a4c7d95c7aad364242aebdf167",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T14:08:28Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.553018290882468,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2309,
+      "batch_code": "BAT-66d9d2d4b8d755d9970cbf7dbc24f87a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T14:38:21Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2310,
+      "batch_code": "BAT-fce1bf79d4f85f9486197d73c7d7f0dc",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T15:18:44Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.0565638416673511,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2312,
+      "batch_code": "BAT-2be880d6fce054138196b75cc2804222",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T15:55:12Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.15072401504360672,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2311,
+      "batch_code": "BAT-7838b77985f75e148ff52604eae761fa",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T16:10:24Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2313,
+      "batch_code": "BAT-74d447422b485ea0b700c6cdc0307b0e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T16:24:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2314,
+      "batch_code": "BAT-a227588525d35c848e72336beaeaff2f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T17:14:28Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2315,
+      "batch_code": "BAT-b66df88a12f75ce99b8dfff226ebec10",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T17:34:52Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2316,
+      "batch_code": "BAT-e3bc4a94c9cc5a5f82d5dabab75d7a21",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T18:25:15Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2317,
+      "batch_code": "BAT-429570b23dd757fc862b3257649e2d79",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T18:58:36Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2318,
+      "batch_code": "BAT-829b36f618825438a8a477f080207830",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T19:13:49Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.03128678990124045,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2319,
+      "batch_code": "BAT-9c0ae8677f1b543db4a1fc63272af519",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T19:39:13Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.34108716789811805,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2320,
+      "batch_code": "BAT-405540059127562c87d1bc9ef72fcd13",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T20:14:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2321,
+      "batch_code": "BAT-1de1e486cf1858aeb17a4e8924ce4b69",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T21:08:05Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2322,
+      "batch_code": "BAT-685cedd2ca05543f8519623a22233e38",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T21:11:12Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6330320962808705,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2323,
+      "batch_code": "BAT-90190ed441e95b69bc25f2c8fe3ff342",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T21:26:05Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.05085621005475638,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.03810587091207888,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2324,
+      "batch_code": "BAT-e03da9d451bd5d948e4dbf02c7e84dc0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T22:10:30Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6878655304252377,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2325,
+      "batch_code": "BAT-c33e9f13f33058948ddbfeb2eb0032f0",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T22:44:27Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6400778084278931,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2326,
+      "batch_code": "BAT-a1c5e0fcde83541e971bb1146af6125f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T23:32:20Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2328,
+      "batch_code": "BAT-5e9f6dd833185ab18bfa23c4a8a76d86",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-18T23:53:09Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6972261534868182,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2327,
+      "batch_code": "BAT-627b5040235b59748bf5013366cbbcbb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-18T23:49:41Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.15544626923895496,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2329,
+      "batch_code": "BAT-4ebf690fa9645d1bbdafb6d662ab14bf",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T00:56:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2330,
+      "batch_code": "BAT-40046bc28c36573eaef35431561fc901",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T01:02:43Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6566306679230569,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2331,
+      "batch_code": "BAT-b225e42dbdde5360993f501144a65ced",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T01:30:39Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2332,
+      "batch_code": "BAT-2efc169fd8c2535d80bfd942e5edc0e0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T02:03:12Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2333,
+      "batch_code": "BAT-1f7111a744f453f0859a0f142092f1b0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T02:38:23Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.037506910615171175,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 2,
+          "score": 0.037126363537893496,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2334,
+      "batch_code": "BAT-63157cd613575f8db4b8bf021fc8a2ef",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T03:10:42Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2335,
+      "batch_code": "BAT-1fcbc1b8c0b5556b9ea995f242bdbdff",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T03:39:58Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2336,
+      "batch_code": "BAT-bbfc2e7131c4520695fd7d524caccf16",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T04:02:10Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6414440303577729,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.43535127395879536,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2337,
+      "batch_code": "BAT-0f354c0059a955fabadf78937292fecc",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T04:38:39Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.5813488660231283,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2338,
+      "batch_code": "BAT-9c0a710619135bd8940e70cf1de64001",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T05:02:57Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2339,
+      "batch_code": "BAT-7af95b53334659158221f44c78d684d7",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T05:14:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2340,
+      "batch_code": "BAT-137b43ca41c458b488b541164552845b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T06:04:18Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2341,
+      "batch_code": "BAT-063e9a7249b959c5ad3909964245938a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T06:35:31Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2342,
+      "batch_code": "BAT-f2aa19e22fef54a0bbcfb6cbb5ec47b1",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T07:10:56Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2343,
+      "batch_code": "BAT-684f159bcb7f59e99059b92f040b3d0e",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T07:40:25Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.5969233756790353,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2344,
+      "batch_code": "BAT-2d0026369f5b5381863e8f952a558175",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T07:45:30Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6790719824596196,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2345,
+      "batch_code": "BAT-8cc610b034fd58219cc4fed09fdfa2f9",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T08:24:41Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.6667521765795785,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2346,
+      "batch_code": "BAT-12540b8920db52c89f98e5d389e67088",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T09:03:56Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.30589708516516784,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2347,
+      "batch_code": "BAT-c60e6cf51e4954e993c10383dec08434",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T09:35:41Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2348,
+      "batch_code": "BAT-114cada6dc4552b987d7d31858ae8f45",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T09:34:55Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2349,
+      "batch_code": "BAT-99b8c92043b150b08d955cbba70fbe9a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T10:33:57Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2350,
+      "batch_code": "BAT-0d6d8e8437d65122b5ed4dd0eae3bd95",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T11:15:54Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2351,
+      "batch_code": "BAT-8355359c975f55f8a0a121dbc3a0241b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T11:48:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2352,
+      "batch_code": "BAT-59119078a0b75fd89bd6494466a6fe1e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T12:06:39Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.05045874607433762,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2353,
+      "batch_code": "BAT-2ef19f117ee45dbaad084a4c5fccc111",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T13:01:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2354,
+      "batch_code": "BAT-070f9a8885955eadbde1d76143d29e98",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T13:08:00Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2355,
+      "batch_code": "BAT-e875dc9bff7e5e7687db05d745e55021",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T13:19:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2356,
+      "batch_code": "BAT-de97bec45074505c85e1a9e63a2e9d3e",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T14:07:13Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2357,
+      "batch_code": "BAT-ddcd7d0df72a59789b997ea7444ccb46",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T14:33:29Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.5839356263369808,
+          "actionable": true
+        }
+      ],
+      "scenario": "A",
+      "planted_factors": [
+        "furnace_temperature"
+      ]
+    },
+    {
+      "batch_id": 2358,
+      "batch_code": "BAT-f6f35c13c01a5c299483060687db036b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T15:00:01Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.1292133122119146,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2359,
+      "batch_code": "BAT-d855d5d9598055d79d7bdea7e3bfdc08",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T15:38:08Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2360,
+      "batch_code": "BAT-2b0ac689080e5fb290f2e7aa7a638ea9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T16:16:57Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2361,
+      "batch_code": "BAT-fb2db450e7285014a25f1af5cfc9c479",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T16:22:10Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.35768392375367686,
+          "actionable": true
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2362,
+      "batch_code": "BAT-b1c8f92945c25a39855b2a28c27287e6",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T17:05:09Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2363,
+      "batch_code": "BAT-42acee8d205c5b03a14c6713430286a3",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T17:38:59Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6816114283135339,
+          "actionable": true
+        },
+        {
+          "candidate_key": "material_quality",
+          "rank": 2,
+          "score": 0.48957301563767613,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "cooling_rate",
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2364,
+      "batch_code": "BAT-f9438709c07d5aab9be1c40a51c7db7f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T18:10:07Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2365,
+      "batch_code": "BAT-5bc1ee25cc385004b71248d2c24fea86",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T18:15:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2366,
+      "batch_code": "BAT-a19abec4587e55f38d37fc0783dc295b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T19:18:13Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2367,
+      "batch_code": "BAT-d9a37055361954eda3542f19121b697c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T19:38:20Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.13839615896651072,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2368,
+      "batch_code": "BAT-2b97bcb598bc59daa374356b468bbf23",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-19T20:08:57Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.5829143340572072,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2369,
+      "batch_code": "BAT-02a4fc6ddaff5d77b942224512cb52c9",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T20:47:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2370,
+      "batch_code": "BAT-f774df1c4bd95338ae431084f6b923f0",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T20:57:08Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2371,
+      "batch_code": "BAT-ed56275d89555dba90520cbec5433c10",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T21:41:15Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.16240513114076052,
+          "actionable": false
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.04712002130209821,
+          "actionable": false
+        },
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 3,
+          "score": 0.03927087295560022,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2372,
+      "batch_code": "BAT-e363b934c2875f8bb94c13781f7a0861",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T22:07:01Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2373,
+      "batch_code": "BAT-9f6b9e232fa55a7081237c6e5cbe93ed",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T22:52:32Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2374,
+      "batch_code": "BAT-a41d59091ef65236ae718f3444094284",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T23:12:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2375,
+      "batch_code": "BAT-1c467121ebcc558a976e04e7d9261b28",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-19T23:28:45Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2376,
+      "batch_code": "BAT-9961e58466f95a84b4eb1250e53fd462",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T00:26:34Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2377,
+      "batch_code": "BAT-a27c578857a253f0893b42e3a13e8c47",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T00:46:47Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2378,
+      "batch_code": "BAT-2f9ca22a02e15484b2ab536cd694d4f4",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-20T01:19:34Z",
+      "ranking": [
+        {
+          "candidate_key": "machine_wear",
+          "rank": 1,
+          "score": 0.6559643752096896,
+          "actionable": true
+        }
+      ],
+      "scenario": "C",
+      "planted_factors": [
+        "machine_wear"
+      ]
+    },
+    {
+      "batch_id": 2379,
+      "batch_code": "BAT-037b75c483635201a4c5b9650629dbdd",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T02:06:11Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2380,
+      "batch_code": "BAT-f2ebb0207d39527395a74b03d4994ef4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T02:28:35Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2381,
+      "batch_code": "BAT-d16962364d175422a557638408c9b0f9",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-20T02:43:06Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.701700990638808,
+          "actionable": true
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.6377786240272715,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "machine_wear",
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2382,
+      "batch_code": "BAT-62d92d1de44b52db97087421c770e99a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T03:15:43Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2383,
+      "batch_code": "BAT-22b1813ab5e455e4aa0c86ca160fbf3e",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-20T03:53:43Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.6119510550844661,
+          "actionable": true
+        }
+      ],
+      "scenario": "D",
+      "planted_factors": [
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2384,
+      "batch_code": "BAT-f42011ed5d185ad983a7e6a9e332303a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T04:28:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2385,
+      "batch_code": "BAT-80a28a78731b513682e4ce381b0ac4f4",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-20T04:55:28Z",
+      "ranking": [
+        {
+          "candidate_key": "cooling_rate",
+          "rank": 1,
+          "score": 0.6355787596683753,
+          "actionable": true
+        }
+      ],
+      "scenario": "B",
+      "planted_factors": [
+        "cooling_rate"
+      ]
+    },
+    {
+      "batch_id": 2386,
+      "batch_code": "BAT-1f15f61ee31452c1b617a30b1198cc0c",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T05:20:12Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.6148652900682068,
+          "actionable": true
+        }
+      ],
+      "scenario": "E",
+      "planted_factors": [
+        "assembly_deviation"
+      ]
+    },
+    {
+      "batch_id": 2387,
+      "batch_code": "BAT-e1a2cb2e3ea954bfab59fb857c9a7074",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T05:44:09Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2388,
+      "batch_code": "BAT-655d5f8c5d2f51aca9761a25f1a1c302",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T06:00:22Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.14243435214857417,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04265489500438501,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2389,
+      "batch_code": "BAT-713ad812f88e52b1aada3830fd5f2fcb",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T06:51:39Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.04538215425958235,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2390,
+      "batch_code": "BAT-cc96b31424fc5c8a8f28d0457bf55d9a",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T07:20:39Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2391,
+      "batch_code": "BAT-2012629aa4a35767802c5bb61093845f",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T07:55:30Z",
+      "ranking": [
+        {
+          "candidate_key": "furnace_temperature",
+          "rank": 1,
+          "score": 0.11386997346786575,
+          "actionable": false
+        }
+      ],
+      "scenario": "negative_control",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2392,
+      "batch_code": "BAT-a609cefebcae591ab00466e5b09ff839",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T08:21:23Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2393,
+      "batch_code": "BAT-5bf38fed290a52e09059b1fd681fb602",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T08:43:07Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2394,
+      "batch_code": "BAT-8397dd49db4456939ef4ffa7d4492ea8",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T09:25:17Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2395,
+      "batch_code": "BAT-2ead2bdd099352d8887f2f0c0c01ae85",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T09:48:40Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2396,
+      "batch_code": "BAT-50c2bc02bee953ef8fff28ec83271b72",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T10:29:11Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2397,
+      "batch_code": "BAT-acdbd6db82ae57f785ea799c511a152c",
+      "observed_defect": true,
+      "cutoff_at": "2025-02-20T10:52:00Z",
+      "ranking": [
+        {
+          "candidate_key": "material_quality",
+          "rank": 1,
+          "score": 0.5502273345967662,
+          "actionable": true
+        },
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 2,
+          "score": 0.548828642632917,
+          "actionable": true
+        }
+      ],
+      "scenario": "F",
+      "planted_factors": [
+        "assembly_deviation",
+        "material_quality"
+      ]
+    },
+    {
+      "batch_id": 2398,
+      "batch_code": "BAT-468b6ba479875f82ba5633b0ba634da4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T11:23:06Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2399,
+      "batch_code": "BAT-229fdf821f8e5bda8ff361a1789c27e4",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T12:01:27Z",
+      "ranking": [],
+      "scenario": "normal",
+      "planted_factors": []
+    },
+    {
+      "batch_id": 2400,
+      "batch_code": "BAT-06be68b7d32253bd8e599bd09d70376b",
+      "observed_defect": false,
+      "cutoff_at": "2025-02-20T12:01:04Z",
+      "ranking": [
+        {
+          "candidate_key": "assembly_deviation",
+          "rank": 1,
+          "score": 0.30919138154932235,
+          "actionable": false
+        },
+        {
+          "candidate_key": "machine_wear",
+          "rank": 2,
+          "score": 0.04243239505626078,
+          "actionable": false
+        }
+      ],
+      "scenario": "normal",
+      "planted_factors": []
+    }
+  ]
+}

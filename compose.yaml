@@ -1,0 +1,33 @@
+name: factorytrace-ai
+services:
+  backend:
+    build: ./backend
+    environment:
+      FACTORYTRACE_DATABASE_URL: sqlite:////app/data/runtime/factorytrace.db
+      FACTORYTRACE_LOG_LEVEL: ${FACTORYTRACE_LOG_LEVEL:-INFO}
+      FACTORYTRACE_IMPORT_MAX_FILE_BYTES: ${FACTORYTRACE_IMPORT_MAX_FILE_BYTES:-8388608}
+      FACTORYTRACE_IMPORT_MAX_REQUEST_BYTES: ${FACTORYTRACE_IMPORT_MAX_REQUEST_BYTES:-33554432}
+      FACTORYTRACE_IMPORT_MAX_ROWS: ${FACTORYTRACE_IMPORT_MAX_ROWS:-100000}
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - factorytrace-data:/app/data/runtime
+      - ./data/demo/observations:/app/data/demo/observations:ro
+    healthcheck:
+      test: ["CMD", "/app/backend/.venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  factorytrace-data:

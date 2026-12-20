@@ -1,0 +1,136 @@
+{
+  "rca": {
+    "method_version": "rca-evidence-1.0.0",
+    "model_version": "10fb481fe55944736f1ecbd87592ca27f85fb106ea2dc6bae7aaa72bc6dc5e58",
+    "dataset_version": "d28cebcd8c4ef0297ad4f5317ca87fc7313a5c9d5a93d26be612250968296f95",
+    "heldout_batches": 480,
+    "matched_truth_batches": 480,
+    "observed_defects": 111,
+    "defects_without_planted_factors": 1,
+    "root_cause_metrics": {
+      "batches": 110,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 110,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0
+    },
+    "by_scenario": {
+      "A": {
+        "batches": 17,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 17,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      },
+      "B": {
+        "batches": 17,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 17,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      },
+      "C": {
+        "batches": 21,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 21,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      },
+      "D": {
+        "batches": 15,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 15,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      },
+      "E": {
+        "batches": 20,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 20,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      },
+      "F": {
+        "batches": 20,
+        "top1_accuracy": 1.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "top3_all_factors": 20,
+        "top3_all_factors_rate": 1.0,
+        "actionable_coverage": 1.0
+      }
+    },
+    "multi_factor": {
+      "batches": 20,
+      "top1_accuracy": 1.0,
+      "top3_recall": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "top3_all_factors": 20,
+      "top3_all_factors_rate": 1.0,
+      "actionable_coverage": 1.0,
+      "at_least_two_planted_in_top3": 20
+    },
+    "negative_controls": {
+      "batches": 43,
+      "any_hypothesis": 43,
+      "actionable_false_attributions": 1,
+      "actionable_false_attribution_rate": 0.023255813953488372
+    }
+  },
+  "dataset": {
+    "dataset_id": "3d229676-80cf-51b8-b996-7ece04a7cf05",
+    "generator_version": "1.0.0",
+    "factory": "NovaForge Components",
+    "synthetic": true,
+    "config": {
+      "seed": 42,
+      "batch_count": 2400,
+      "start_at": "2025-01-01T06:00:00Z",
+      "arrival_interval_minutes": 30,
+      "batches_per_lot": 4,
+      "samples_per_stage": 4,
+      "maintenance_every_runs": 30,
+      "maintenance_duration_minutes": 45,
+      "sensor_noise_scale": 1.0,
+      "scenario_weights": {
+        "normal": 0.6,
+        "A": 0.05,
+        "B": 0.05,
+        "C": 0.05,
+        "D": 0.05,
+        "E": 0.05,
+        "F": 0.05,
+        "negative_control": 0.1
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "1",
+      "name": "Demo case 1",
+      "batch_code": "BAT-e4369e2e8b2f546baf5315171338fd17"
+    },
+    {
+      "id": "2",
+      "name": "Demo case 2",
+      "batch_code": "BAT-5398769c877b5069b175865492b129dc"
+    },
+    {
+      "id": "3",
+      "name": "Demo case 3",
+      "batch_code": "BAT-4521e01be1c7562aa3ffaf182171e017"
+    }
+  ]
+}
