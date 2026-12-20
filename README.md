@@ -2,9 +2,7 @@
 
 **Team Nova · HACKDAY 2.0 · IND06 · Industry 4.0 & Manufacturing**
 
-![FactoryTrace AI responsive overview UI design preview](docs/assets/factorytrace-overview.gif)
-
-*Responsive UI design preview (Figma wireframe: 1440 px desktop, 1200 px laptop, 768 px tablet, and 390 px mobile). Live running metrics, charts, stages, and incident rows are populated exclusively from the backend `/api/factory/overview` API.*
+![FactoryTrace AI six-stage manufacturing animation](docs/assets/factory-working.gif)
 
 FactoryTrace AI will connect fragmented synthetic manufacturing records, reconstruct production
 lineage, detect anomalous operating conditions, and rank plausible defect root causes with
